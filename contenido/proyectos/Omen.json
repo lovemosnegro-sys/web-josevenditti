@@ -1,0 +1,61 @@
+{
+  "titulo": "Omen",
+  "nombre_menu": "Omen",
+  "nombre_disco": "",
+  "en_proyectos": false,
+  "en_discografia": true,
+  "orden": 200,
+  "color": "#e9ffe4",
+  "subtitulo": "Physical (vinyl) and Digital.",
+  "creditos": "Released by Coro.  \nDate: 2022",
+  "bloques": [
+    {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=9sqM5u2Miyw"
+    },
+    {
+      "tipo": "audio",
+      "url": "https://open.spotify.com/embed/album/1VNYUzSCgkx9al7QTSoOLZ?utm_source=generator&theme=0",
+      "alto": 380
+    }
+  ],
+  "texto_en": "*In ancient cultures, an* ***Omen****, was a phenomenon that referred to the advent of a change.*\n\n*In ancient Greece, by carefully observing bird cries and the way they flew, augurs tried to predict the future.*\n\n*In ancient Roman religions, however, the augurs interpreted the sounds to determine the will of the gods in response to specific questions.*\n\n***Omen is José Venditti's first full-length studio album,*** *after the release of several digital EP's (Audiotalaia, 2019), and the cassette release of several live performances such as the Concerto para Plantas (Crystal Mine, 2019) exhibited at the MACBA, or the cassette The Broken Hill resulting from the live performance with Javi Cruz at the Reina Sofia National Museum (Crystal Mine, 2022).*\n\n*Omen is an album* ***composed of 7 sound pieces*** *that seek to generate in the listener states of uncertainty and urgency, the sensation of something that is yet to come and that forces them to imagine possibilities, it is the* ***sound representation of an Omen.***\n\n*Omen is also the result of 3 years of work around the search for new sonorities with the saxophone, modular synthesizer, field recordings, percussion instruments and a special interest in dissociating sounds from the sound sources they come from, mixing them, confusing them until blurring their limits.*\n\n*Listen full album* [***here***](https://open.spotify.com/album/1VNYUzSCgkx9al7QTSoOLZ?si=jfWbZ70VRSGZFTHUF_oZhA)",
+  "texto_es": "*En culturas ancestrales, un* ***Omen*** *(también considerado presagio o augurio) es un fenómeno que hace referencia al advenimiento de un cambio.*\n\n*En la antigua Grecia, mediante la observación cuidadosa de los gritos de pájaro y la forma en que volaban, los augures intentaban predecir el futuro.*\n\n*En la antigua religión romana, en cambio, los augures interpretaban los sonidos para determinar la voluntad de los dioses en respuesta a preguntas específicas.*\n\n*Omen es el* ***primer album largo de estudio de José Venditti,*** *tras la edición de varios EP’s en digital (Audiotalaia, 2019), y la edición en cassette de varias performance en directo como el Concerto para Plantas (Crystal Mine, 2019) expuesto en el MACBA, o el cassette The Broken Hill resultado de la performance en directo realizada con Javi Cruz en Museo Nacional Reina Sofia (Crystal Mine, 2022).*\n\n*Omen es un trabajo compuesto por* ***7 piezas*** *que buscan generar en quien escucha estados de incertidumbre y urgencia, la sensación de algo que está por llegar y que fuerce a imaginar posibilidades,* ***la representación sonora de un augurio.***\n\n*Omen es también el resultado de 3 años de trabajo en torno a la búsqueda de nuevas sonoridades con el saxofón, sintetizador modular, grabaciones de campo, percusión y un interés especial en disociar los sonidos de las fuentes sonoras de donde proceden, de mezclarlas, de confundirlas hasta difuminar sus límites.*\n\n*Escuchar el álbum* [***aquí***](https://open.spotify.com/album/1VNYUzSCgkx9al7QTSoOLZ?si=8HpSS5JRSbWgC0LqtujI8Q)",
+  "bloques_final": [
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/omen-01.jpg",
+      "enlace": "https://open.spotify.com/track/5SwWeAgLMr2gqNdRFd5cMt?si=f6db15a0406d41df"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/omen-02.jpg",
+      "enlace": "https://open.spotify.com/track/5h1JmJJSttBkCPLGu0m4JC?si=7ad01ff4559a4b91"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/omen-03.jpg",
+      "enlace": "https://open.spotify.com/track/2Wa6zN1bSLVvGBFgFbk6uf?si=8380be3d45684c0e"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/omen-04.jpg",
+      "enlace": "https://open.spotify.com/track/5u208WOXLhSnzBRqVZxDGJ?si=de902cdf17e54972"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/omen-05.jpg",
+      "enlace": "https://open.spotify.com/track/3Wi8yj3a4zP4NZ04K5fVVq?si=ec9aa1b11ee6422f"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/omen-06.jpg",
+      "enlace": "https://open.spotify.com/track/0kPl9GBhbG6jswG9ogo4NE?si=5b63bb18520b442e"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/omen-07.jpg",
+      "enlace": "https://open.spotify.com/track/4SIbvrmTR5Q6ioZEHfjs14?si=7324ee8748414f72"
+    }
+  ]
+}

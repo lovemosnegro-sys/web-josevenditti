@@ -1,0 +1,57 @@
+{
+  "titulo": "Un Requiem",
+  "nombre_menu": "Un Requiem",
+  "nombre_disco": "",
+  "en_proyectos": true,
+  "en_discografia": false,
+  "orden": 260,
+  "color": "#f9f5cc",
+  "imagen_raton": "/imagenes/raton-un-requiem.jpg",
+  "subtitulo": "*Performance & Activation*",
+  "creditos": "Collaborative project: José Venditti & Javi Cruz",
+  "bloques": [
+    {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=t08PfiDldSs"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/un-requiem-01.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/un-requiem-02.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/un-requiem-03.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/un-requiem-04.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/un-requiem-05.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/un-requiem-06.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/un-requiem-07.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/un-requiem-08.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/un-requiem-09.jpg"
+    }
+  ],
+  "texto_en": "### A Carte Blanche (Black Press), a Requiem\n\nWhat we seek to do has already begun: the saxophone that José played for the last two decades has been flattened in a hydraulic press.\n\nIn full view of many people.\n\nWhile José played a few final notes. A requiem.\n\nIt took place at ACME thanks to their *Cartablanca* program, their support, and their infinite hospitality.\n\nThe heart of this exploration lies in entirely transforming one object into another: a wind instrument—the alto saxophone—into a percussion instrument; a sort of percussive jewel to serve José in future musical projects.\n\nThe alto sax is primarily made of brass, but also textile, resin, plastics, reed, and silicone.\n\nThese materials, hitherto configured as a musical instrument, have begun to be reprogrammed—in dialogue with Javi Cruz’s processes—to become a different musical instrument; moving from managing wind to serving as percussion.\n\n*Supported by a Grant for Independent Spaces from the Madrid City Council (Ayto. de Madrid).*",
+  "texto_es": "***una carta blanca (prensa negra),***  \n***un réquiem***\n\nLo que buscamos hacer ya ha comenzado: el saxofón con el que José tocó las dos últimas décadas lo hemos apisonado en una prensa hidráulica.\n\nA la vista de mucha gente.\n\nMientras José tocaba unas últimas notas. Un réquiem.\n\nPasó en ACME gracias a su Cartablanca, su acompañamiento y su hospitalidad infinita.\n\nEl nudo de esta exploración consiste en transformar enteramente un objeto en otro: un instrumento de viento, el saxofón alto, en un instrumento de percusión, una especie de joya percutiva, que sirva a José en futuros proyectos musicales.\n\nEl saxo alto está fabricado sobre todo con latón, pero también con textil, resina, plásticos, caña y silicona.\n\nEstos materiales, configurados hasta ahora como un instrumento musical, han comenzado a ser reprogramados, en diálogo con los procesos de Javi Cruz, para ser otro instrumento musical, y de servirnos para gestionar el viento pasarán a servirnos para percutir.\n\nGracias a una de las Ayudas a Espacios Independientes del Ayto. de Madrid",
+  "bloques_final": []
+}

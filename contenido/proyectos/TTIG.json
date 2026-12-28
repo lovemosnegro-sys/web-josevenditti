@@ -1,0 +1,26 @@
+{
+  "titulo": "TTIG",
+  "nombre_menu": "TTIG",
+  "nombre_disco": "",
+  "en_proyectos": false,
+  "en_discografia": true,
+  "orden": 100,
+  "color": "#dfe7ff",
+  "subtitulo": "Digital",
+  "creditos": "Self-edited  \nYear: 2015",
+  "bloques": [
+    {
+      "tipo": "audio",
+      "url": "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/63342792&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true",
+      "alto": 450
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/ttig-01.jpg"
+    }
+  ],
+  "texto_en": "In November 2014 NegrøNegrø release TTIG (The Thrill isn't Gone), the first mini-EP self-published by the artist. After two maxis who experimented with sounds close to electronic blues, boleros and roots music with distortion, he works on this time with electronic music and various sounds of Jazz.\n\nThe experimentation with voices is different from the previous works, combining this time samples with recorded voice. Voice and lyrics are one more instrument in songs; Are an element that is placed at the same height as the saxophones or synthesizers, modifying the piece, and this last one being the protagonist.",
+  "texto_es": "En Noviembre de 2014 NegrøNegrø autoedita TTIS (The Thrill isn’t gone), el primer mini-EP autoeditado por el artista. Tras dos maxis que experimentaban con sonidos cercanos al blues electrónico, los boleros y músicas de raíz con distorsión, NN profundiza en esta ocasión en la electrónica y diversos sonidos del Jazz.\n\nLa experimentación con voces es distinta a los trabajos anteriores, combinando esta vez samples con voz grabada. Así, la voz y las letras funcionan como un instrumento más en las canciones; como un elemento que se sitúa a la misma altura que los saxofones o sintetizadores, modificando al conjunto, y resultando éste último el protagonista.",
+  "bloques_final": [],
+  "nota_menu": "(as Negrønegrø)"
+}

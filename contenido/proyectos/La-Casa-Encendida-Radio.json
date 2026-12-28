@@ -1,0 +1,37 @@
+{
+  "titulo": "La Casa Encendida Radio",
+  "nombre_menu": "La Casa Encendida Radio",
+  "nombre_disco": "",
+  "en_proyectos": true,
+  "en_discografia": false,
+  "orden": 80,
+  "color": "#f67bff",
+  "imagen_raton": "/imagenes/raton-la-casa-encendida-radio.webp",
+  "subtitulo": "Sound Identity for La Casa Encendida Radio by José Venditti & Institute for Postnatural Studies",
+  "creditos": "Collaborative project: José Venditti, Institute for Postnatural Studies  \nDate: 2020-2021",
+  "bloques": [
+    {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=Su-kFGqOkBg",
+      "mitad": true
+    },
+    {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=sSXnmQ4hHlc",
+      "mitad": true
+    },
+    {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=m0ZYORE6mZs",
+      "mitad": true
+    },
+    {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=vnr7Aa1ITVw",
+      "mitad": true
+    }
+  ],
+  "texto_en": "**La Casa Encendida Radio** is a platform for sound experimentation that wants to explore the radio format from an artistic perspective, a space to share interests and concerns with a multitude of voices that resonate in our present and an archive of sounds from our recent history.\n\n**The sound identity of La Casa Encendida Radio** is provided by the **Institute for Postnatural Studies & José Venditti**, who propose, in line with radio programming, a soundscape where analog sounds are intermixed with digitally processed sounds, synthesizers generate sounds of nature while human voices are transformed into machines, generating new auditory relationships and fragile balances between the natural and the artificial.\n\nThis project thus invites us to broaden our auditory spectrum, to listen to other voices and other beings, and to imagine desirable worlds of a future from a planetary consciousness.\n\n---\n\n## More info at [radio.](http://radio.lacasaencendida.es)[lacasaencendida.es/proyecto/](http://lacasaencendida.es/proyecto/)",
+  "texto_es": "**La Casa Encendida Radio** es una plataforma de experimentación sonora que quiere explorar el formato radiofónico desde una perspectiva artística, un espacio para compartir intereses e inquietudes con multitud de voces que resuenan en nuestro presente y un archivo de sonidos de nuestra historia reciente.\n\n**La identidad sonora de La Casa Encendida Radio** corre a cargo del **Institute for Postnatural Studies & José Venditti**, que proponen, en línea con la programación radiofónica, un paisaje sonoro donde los sonidos analógicos se entremezclan con los sonidos procesados digitalmente, los sintetizadores generan sonidos de la naturaleza mientras que las voces humanas se transforman en máquinas, generando nuevas relaciones auditivas y frágiles equilibrios entre lo natural y lo artificial.\n\nEste proyecto invita así a ampliar nuestro espectro auditivo, a escuchar a otras voces y otros seres, y a imaginar mundos deseables de un futuro desde una conciencia planetaria.\n\n---\n\n## Más info en [radio.lacasaencendida.es/proyecto/](http://radio.lacasaencendida.es)",
+  "bloques_final": []
+}

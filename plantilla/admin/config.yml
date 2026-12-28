@@ -1,0 +1,102 @@
+backend:
+  name: github
+  repo: __REPO__
+  branch: __RAMA__
+  skip_ci: true          # guardar no publica; publicar es un botón aparte
+media_folder: contenido/imagenes
+public_folder: /imagenes
+site_url: https://josevenditti.com
+editor: { preview: false }
+slug: { encoding: ascii, clean_accents: true }
+collections:
+  - name: agenda
+    label: Agenda y ajustes
+    files:
+      - name: fechas
+        label: Live Dates
+        file: contenido/fechas.json
+        format: json
+        fields:
+          - name: fechas
+            label: Fechas
+            label_singular: fecha
+            widget: list
+            collapsed: true
+            add_to_top: true
+            summary: "{{fecha}} · {{texto}}"
+            hint: No hace falta ordenarlas ni moverlas a Past. Lo hace la web sola.
+            fields:
+              - { name: fecha, label: Día, widget: datetime, type: date, format: YYYY-MM-DD, hint: "Si dura varios días, pon el último." }
+              - { name: etiqueta, label: Fecha tal como se lee, required: false, hint: "Solo si dura varios días. Por ejemplo: 18/19.06.2026" }
+              - { name: texto, label: Texto }
+              - { name: enlace, label: Enlace (entradas o información), required: false }
+      - name: ajustes
+        label: Portada y menú
+        file: contenido/ajustes.json
+        format: json
+        fields:
+          - { name: nombre, label: Nombre }
+          - { name: presentacion, label: Presentación, widget: text }
+          - { name: descripcion_google, label: Descripción para Google, widget: text }
+          - { name: banda_texto, label: "Banda en movimiento: texto", required: false }
+          - { name: banda_enlace_texto, label: "Banda en movimiento: parte con enlace", required: false }
+          - { name: banda_enlace, label: "Banda en movimiento: enlace", required: false }
+          - { name: imagen_portada, label: Imagen de portada, widget: image }
+          - { name: enlace_portada, label: Enlace de la portada, required: false, hint: "Por ejemplo: /GAMMA" }
+          - { name: imagen_nombre, label: Imagen al pasar el ratón por tu nombre, widget: image, required: false }
+          - { name: titulo_lugares, label: Título de la lista de lugares }
+          - name: lugares
+            label: Lugares
+            widget: list
+            collapsed: true
+            summary: "{{texto}}"
+            fields: [{ name: texto, label: Texto }, { name: enlace, label: Enlace, required: false }]
+          - name: redes
+            label: Redes
+            widget: list
+            collapsed: true
+            summary: "{{texto}}"
+            fields: [{ name: texto, label: Texto }, { name: enlace, label: Enlace }]
+  - name: proyectos
+    label: Proyectos y discos
+    label_singular: proyecto
+    folder: contenido/proyectos
+    create: true
+    extension: json
+    format: json
+    identifier_field: titulo
+    slug: "{{titulo}}"
+    summary: "{{titulo}}"
+    sortable_fields: { fields: [orden, titulo], default: { field: orden, direction: descending } }
+    fields:
+      - { name: titulo, label: Título }
+      - { name: nombre_menu, label: Nombre en el menú, required: false, hint: Si lo dejas vacío se usa el título. }
+      - { name: nombre_disco, label: Nombre en Discography, required: false }
+      - { name: nota_menu, label: Nota junto al nombre, required: false }
+      - { name: en_proyectos, label: Sale en Projects, widget: boolean, default: true, required: false }
+      - { name: en_discografia, label: Sale en Discography, widget: boolean, default: false, required: false }
+      - { name: orden, label: Orden, widget: number, value_type: int, required: false, hint: "Número más alto, más arriba. Vacío = el primero." }
+      - { name: color, label: Color de fondo, widget: color, default: "#ffffff" }
+      - { name: imagen_raton, label: Imagen al pasar el ratón, widget: image, required: false, hint: "Mejor una franja apaisada, de unos 1400 × 470 px." }
+      - { name: subtitulo, label: Subtítulo, widget: text, required: false }
+      - { name: creditos, label: Créditos y fecha, widget: text, required: false }
+      - &bloques
+        name: bloques
+        label: Vídeos, fotos y audio
+        label_singular: bloque
+        widget: list
+        required: false
+        collapsed: true
+        typeKey: tipo
+        types:
+          - { name: imagen, label: Foto, fields: [{ name: imagen, label: Foto, widget: image }, { name: pie, label: Pie de foto, required: false }, { name: enlace, label: Enlace, required: false }] }
+          - { name: video, label: Vídeo, fields: [{ name: url, label: Enlace de YouTube o Vimeo }, { name: mitad, label: A media anchura, widget: boolean, default: false, required: false }] }
+          - { name: galeria, label: Fotos en fila, fields: [{ name: imagenes, label: Fotos, widget: image, multiple: true }] }
+          - { name: audio, label: "Audio (Bandcamp, SoundCloud, Spotify)", fields: [{ name: url, label: Dirección del reproductor, hint: "La que va dentro de src=\"…\" en el código para insertar." }, { name: alto, label: Alto en píxeles, widget: number, value_type: int, default: 120 }] }
+          - { name: texto, label: Texto, fields: [{ name: texto, label: Texto, widget: markdown }] }
+      - { name: texto_en, label: Texto en inglés, widget: markdown, required: false }
+      - { name: texto_es, label: Texto en español, widget: markdown, required: false }
+      - <<: *bloques
+        name: bloques_final
+        label: Más fotos, debajo del texto
+      - { name: descripcion_google, label: Descripción para Google, widget: text, required: false, hint: Si la dejas vacía se crea sola con el texto. }

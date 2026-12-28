@@ -1,0 +1,26 @@
+{
+  "titulo": "Tu No Me Has Creado",
+  "nombre_menu": "Tu No Me Has Creado",
+  "nombre_disco": "",
+  "en_proyectos": true,
+  "en_discografia": false,
+  "orden": 20,
+  "color": "#a2c0c1",
+  "imagen_raton": "/imagenes/raton-tu-no-me-has-creado.webp",
+  "subtitulo": "Acción sonora por los derechos de la mujer. Proyecto presentado en el Festival Internacional de Arte Sonoro de Montevideo 2017 y en el Museo de la Memoria de Montevideo.",
+  "creditos": "Curated by: *Lucía Chamorro, Ingrid Palacios, Laura Rodríguez, Elena Solis.*  \nDate: 2017",
+  "bloques": [
+    {
+      "tipo": "audio",
+      "url": "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/962727340&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true",
+      "alto": 450
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/tu-no-me-has-creado-01.jpg"
+    }
+  ],
+  "texto_en": "The bots and virtual assistants that we use in our daily technological tools (Apple Siri, Microsoft Cortana, Alexa from Amazón, GPS Assistants, Irene from Renfe ...) are represented by female voices, also known as fembots.\n\nIt is, once again, a cultural fantasy created by men for the use of the feminine gender as a sexualized object in the service of the masculine gender.\n\nThe big technology companies create women automata in the development of their AI, as a visible face and brand voice, and in turn, real women only add up to 30% of the workforce in the technology sector, according to figures issued by Apple, Google, Facebook and Amazon.\n\nThe piece that is presented consists of a series of audios where we can listen to these fembots trying to raise their own manifestoes for the rights of women and denouncing the present inequality in their companies.\n\nCompanies that discriminate against women and at the same time use the feminine gender as a brand image and technological innovation.",
+  "texto_es": "Los bots y asistentes virtuales que utilizamos en nuestras herramientas tecnológicas diarias (Siri de Apple, Cortana de Microsoft, Alexa de Amazón, los asistente GPS, Irene de Renfe…) son representados por voces femeninas, también conocidos como fembots.\n\nEs, una vez más, una fantasía cultural creada por hombres para la utilización del género femenino como objeto sexualizado al servicio del género masculino.\n\nLas grandes empresas tecnológicas crean mujeres autómatas en el desarrollo de sus IA, como cara visible y voz de marca, y a su vez, las mujeres reales apenas suman el 30% de la fuerza de trabajo en el sector tecnológico, según cifras emitidas por Apple, Google, Facebook y Amazon.\n\nLa pieza que se presenta consiste en una serie de audios donde podemos escuchar a estos fembots intentando plantear sus propios manifiestos en pro de los derechos de la mujer y denunciando la desigualdad presente en sus empresas.\n\nEmpresas que discriminan a la mujer y al mismo tiempo utilizan el género femenino como imagen de marca e innovación tecnológica.",
+  "bloques_final": []
+}

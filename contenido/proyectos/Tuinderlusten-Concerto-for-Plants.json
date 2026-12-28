@@ -1,0 +1,45 @@
+{
+  "titulo": "Tuinderlusten",
+  "nombre_menu": "Tuinderlusten (Concerto for Plants)",
+  "nombre_disco": "",
+  "en_proyectos": true,
+  "en_discografia": false,
+  "orden": 70,
+  "color": "#93ff7b",
+  "imagen_raton": "/imagenes/raton-tuinderlusten-concerto-for-plants.webp",
+  "subtitulo": "A Post-nature sound performance by José Venditti & Institute for Postnatural Studies",
+  "creditos": "Collaborative project: José Venditti, Institute for Postnatural Studies  \nDate: 2019-2020",
+  "bloques": [
+    {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=lZrclNJW7xM"
+    },
+    {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=5OcuvSdt1kM"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/tuinderlusten-concerto-for-plants-01.jpg"
+    },
+    {
+      "tipo": "galeria",
+      "imagenes": [
+        "/imagenes/tuinderlusten-concerto-for-plants-02.jpg",
+        "/imagenes/tuinderlusten-concerto-for-plants-03.jpg"
+      ]
+    },
+    {
+      "tipo": "audio",
+      "url": "https://bandcamp.com/EmbeddedPlayer/album=887370090/size=small/bgcol=ffffff/linkcol=0687f5/track=3238936145/transparent=true/",
+      "alto": 42
+    },
+    {
+      "tipo": "texto",
+      "texto": "[>> Entrevista en Radio Clásica RTVE <<](https://www.rtve.es/play/audios/longitud-de-onda/pueden-plantas-escuchar-04-11-2021/6178703/)"
+    }
+  ],
+  "texto_en": "*Tuinderlusten* is an experimental project between the visual and sound arts which invites to rethink our relationship with nature, establishing an active dialogue between humans and plants.\n\nTaking the original name from the work *The Garden of Earthly Delights* (El Bosco, 1505), a painting depicting a diverse and intertwined humanity coliving among multiple natural structures, the proposal tries to place a vegetal environment at the center of the artistic experience, abandoning the anthropocentric vision of the world and enabling a new field for aesthetic research.\n\nActivating the different sensibilities of both species, the project understands sound perception and the act of listening (in its different forms) as tools for the definitive dissolution of the categorization between nature and culture, trying to establish a new multi-species approach to both creation and experience.\n\n**Can plants listen? Can we translate our words into sound stimuli that they can perceive? Can art become a parliament from which to experience new multispecies and coexistence languages?**\n\nSince the 70s, different artists and scientists have speculated about the ability of plants to perceive certain vibrations and sound frequencies and react to them. The book \"The Secret Life of Plants\" by Peter Tompkins and Christopher Bird, published in 1973, was the activator of new theoretical and artistic works in this direction, and in 1976 Mort Garson created Plantasia, the first album composed with electronic synthesizers designed to be heard by plants and humans.\n\nSince then, new studies have emerged, trying to understand and determine which frequencies stimulate plants, and what physiological responses can be activated. At the same time, contemporary thinking has been drawing a new theoretical framework from which to investigate a new relationship with nature, one that abandons the anthropocentric approach displacing humans from the center of the experience in order to generate new postnatural relationships.\n\n*Tuinderlusten (A postnatural sound performance)* is, in this sense, a listening session halfway between the storytelling and the concert, mixing and stimulating different forms of auditory perception.\n\nThis project stems from the collaboration between the musician and sound artist José Venditti and the Institute for PostNatural Studies and their interest in working on the issue of ecology and its relationship with sound.\n\nBoth begin to research and work around these concepts and release a first version of the project with a Concerto for Plants on November 24, 2019 in the artistic space Pilarica 81.\n\n---\n\n## For contact and more information about the project you can write or call us [HERE](mailto:lovemosnegro@gmail.com).",
+  "texto_es": "*Tuinderlusten* es un proyecto de experimentación entre las artes visuales y las artes sonoras con el que se invita a repensar nuestra relación con la naturaleza, estableciendo un diálogo activo entre los humanos y las plantas.\n\nTomando el nombre original de la obra El Jardín de las Delicias (El Bosco, 1505) en el que describe a una humanidad diversa y entrelazada con múltiples estructuras naturales, la propuesta trata de situar al mundo vegetal en el centro de la experiencia artística, para abandonar la visión antropocéntrica del mundo y posibilitar un nuevo campo de investigación estética.\n\nActivando las distintas sensibilidades de ambas especies, el proyecto entiende la escucha y la percepción sonora (en sus diferentes formas) como herramientas para la definitiva disolución de la categorización entre naturaleza y cultura, tratando de establecer un nuevo entorno multiespecie de creación y experiencia.\n\n**¿Pueden las plantas escuchar? ¿Podemos traducir nuestras palabras en estímulos que sean percibidos por ellas? ¿Puede el arte convertirse en un nuevo parlamento desde donde experimentar lenguajes multiespecie y de coexistencia?**\n\nDesde los años 70, se ha especulado sobre la habilidad de las plantas de percibir determinadas vibraciones y frecuencias sonoras y reaccionar a ellas. El libro “La vida secreta de las plantas” de Peter Tompkins y Christopher Bird publicado en 1973 fue el activador de nuevos trabajos teóricos y artísticos sobre la cuestión, y en 1976 Mort Garson’s creó Plantasia, el primer álbum realizado con sintetizadores electrónicos compuesto para ser escuchado por plantas y humanos.\n\nDesde entonces han surgido nuevos estudios que determinan qué frecuencias estimulan de mejor o peor manera a las plantas y qué respuestas fisiológicas provocan en ellas. Al mismo tiempo, el pensamiento contemporáneo a ido trazando un nuevo marco teórico desde donde reflexionar una nueva relación con la naturaleza, que se desprenda de la mirada antropocéntrica y que desplace definitivamente del centro al humano para generar nuevos espacios de relaciones.\n\n*Tuinderlusten (A postnatural sound performance)* es una sesión de escucha a medio camino entre la charla y el concierto, mezclando y estimulando distintas formas de percepción auditiva.\n\nEste proyecto nace de la colaboración entre el músico y artista sonoro José Venditti el Institute for PostNatural Studies y su interés por abordar la cuestión de la ecología y su relación con el sonido.\n\nAmbos empiezan a investigar y trabajar alrededor de estos conceptos y estrenan una primera versión del proyecto con un Concerto para Plantas el 24 de noviembre de 2019 en el espacio artístico Pilarica 81.\n\n---\n\n## Para contacto y más info del proyecto escríbenos [AQUÍ](mailto:gabrielruizlarrea@gmail.com) o [AQUÍ.](mailto:lovemosnegro@gmail.com)",
+  "bloques_final": []
+}

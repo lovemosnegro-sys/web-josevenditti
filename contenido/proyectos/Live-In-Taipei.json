@@ -1,0 +1,29 @@
+{
+  "titulo": "Live In Taipei",
+  "nombre_menu": "Live In Taipei",
+  "nombre_disco": "",
+  "en_proyectos": false,
+  "en_discografia": true,
+  "orden": 140,
+  "color": "#ff7c00",
+  "subtitulo": "Cassette, digital.",
+  "creditos": "Label: Crystal Mine  \nYear: 2019",
+  "bloques": [
+    {
+      "tipo": "audio",
+      "url": "https://bandcamp.com/EmbeddedPlayer/album=2904401105/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "alto": 120
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/live-in-taipei-01.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/live-in-taipei-02.jpg"
+    }
+  ],
+  "texto_en": "In 2018, I was traveling and playing around Southeast Asia, Taiwan and Hong Kong. Last October, I was invited by Taipei Community Radio to perform a live-set with them.\n\nI decided to play an improvisation set mixing a lot of material that I had recorded in the last months during my trip, saxophone sounds that I recorded on the way, and voices/other real time sounds.\n\nIn that set were born pieces and fragments of my last studio work \"HiperObjetos\".\n\nThis tape contains the result of that live set divided in 2 faces.  \ncredits",
+  "texto_es": "En 2018, estuve viajando y tocando alrededor del sudeste asiático, Taiwan y Hong Kong. En Octubre fui invitado por Taipei Community Radio para realizar un live-set con ellos. Ese día decidí tocar un set de improvisación mezclando gran parte del material que había grabado en los últimos meses durante el viaje, sonidos de saxofón que grababa en ruta, y voces y otros sonidos tocados en vivo.\n\nEn ese set nacieron piezas y fragmentos de lo que ha sido mi último trabajo de estudio “HiperObjetos”.\n\nEsta cinta contiene el resultado de la grabación de ese live set dividida en 2 caras.",
+  "bloques_final": []
+}

@@ -1,0 +1,38 @@
+{
+  "titulo": "Dios, Ministerio, Lluvia y Poder",
+  "nombre_menu": "Dios, Ministerio, Lluvia y Poder",
+  "nombre_disco": "",
+  "en_proyectos": false,
+  "en_discografia": true,
+  "orden": 120,
+  "color": "#f8f8ea",
+  "subtitulo": "Vinyl LP.",
+  "creditos": "Label: Autoplacer  \nYear: 2017",
+  "bloques": [
+    {
+      "tipo": "audio",
+      "url": "https://bandcamp.com/EmbeddedPlayer/album=2294122034/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=3875598918/transparent=true/",
+      "alto": 120
+    },
+    {
+      "tipo": "audio",
+      "url": "https://bandcamp.com/EmbeddedPlayer/album=2294122034/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=3803458094/transparent=true/",
+      "alto": 120
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/dios-ministerio-lluvia-y-poder-01.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/dios-ministerio-lluvia-y-poder-02.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/dios-ministerio-lluvia-y-poder-03.jpg"
+    }
+  ],
+  "texto_en": "*\"Dios, ministerio, lluvia y poder\"* is a vinyl compilation edited by Autoplacer with 11 songs by: Negrønegrø (José Venditti), Difunta Calva, MounQup and Drama.\n\nThe album is presented as a poetic collage that leads us through four alternative landscapes, different but subconnected: \"Dios, ministerio, lluvia y poder\" is a journey that moves from pop to electronics through synth and postpunk through the Negrønegrø (José Venditti) experimentation, Difunta Calva intensity, MounQup rhythm and Drama hypnosis, with an extra-bright design by artist Elena Alonso and designer Maite Zabaleta, in a limited edition of 199 copies.\n\n---\n\n## Album released by [Autoplacer](https://autoplacer.bandcamp.com/)",
+  "texto_es": "\"Dios, ministerio, lluvia y poder\" es un recopilatorio en vinilo editado por Autoplacer con 11 canciones a cargo de: Negrønegrø (José Venditti), Difunta Calva, MounQup y Drama.\n\nEl disco se presenta como un collage poético que nos conduce por cuatro paisajes alternativos, diferentes pero subconectados: \"Dios, ministerio, lluvia y poder\" es un viaje que transita del pop a la electrónica pasando por el synth y el postpunk a través de la experimentación de Negrønegrø (José Venditti), la intensidad de Difunta Calva, el ritmo de MounQup y la hipnosis de Drama, con un diseño extrabrillante realizado por la artista Elena Alonso y la diseñadora Maite Zabaleta, en una edición limitada de 199 copias.\n\n---\n\n## Album editado por [Autoplacer](https://autoplacer.bandcamp.com/)",
+  "bloques_final": []
+}

@@ -1,0 +1,57 @@
+{
+  "titulo": "Espectro Dorado",
+  "nombre_menu": "Espectro Dorado",
+  "nombre_disco": "",
+  "en_proyectos": true,
+  "en_discografia": true,
+  "orden": 210,
+  "color": "#ffe74a",
+  "imagen_raton": "/imagenes/raton-espectro-dorado.webp",
+  "subtitulo": "*AV Live-performance by José Venditti & Marta Verde.*",
+  "creditos": "Collaborative project: José Venditti, Marta Verde.  \nDate: 2024",
+  "bloques": [
+    {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=K6Y5jP_O61I"
+    },
+    {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=QnzAv8hUjJQ"
+    },
+    {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=VPIkgYyWCc8"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/espectro-dorado-01.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/espectro-dorado-02.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/espectro-dorado-03.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/espectro-dorado-04.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/espectro-dorado-05.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/espectro-dorado-06.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/espectro-dorado-07.jpg"
+    }
+  ],
+  "texto_en": "**ESPECTRO DORADO is a performance by Marta Verde and José Venditti that explores the mystical experience of the golden gleam through light, imagery, and sound.**\n\nIt's an audiovisual proposal that delves into the nuances of the spectrum of gold, from ground gold to burnished gold, from chrysolite gold to brass gold, seeking where the human connection with the shine emerges beyond its symbolic relationship with power and money.\n\nThroughout history, the color gold has symbolized abundance, wealth, and power, with gold being one of the most precious metals and coined into \"standard value\" currency.\n\nHowever, the fascination with the golden gleam has transcended its symbolic connection to power and wealth.\n\nThe \"wise gold\" represented a spectrum of colors that elevated spirits to higher states of consciousness, while alchemists believed that gold was the most perfect metal and contained a unique \"vital essence.\"\n\nFor them, the process of transforming metals was a reflection of the alchemist's internal transformation, and the transformation of lead into gold was a metaphor for the transformation of the human soul from darkness to light.\n\nGold also represented the halos that saints wore on their heads, the color of the apple of discord carried by Eris, the solar orbs carried by some Egyptian gods like Ra, or the skin of Chaitania in India.\n\nBefore its commercial value, pre-Columbian peoples in the Americas also used gold for spiritual and ceremonial purposes, while the use of the golden color spectrum has been employed in wind and percussion instruments through brass.",
+  "texto_es": "**ESPECTRO DORADO es una performance de Marta Verde y José Venditti que profundiza en la experiencia mística del brillo dorado a través de la luz, la imagen y el sonido.**\n\nUna propuesta audiovisual que explora los matices del espectro; del oro molido al bruñido, del dorado crisolita al del latón, para indagar en la conexión humana con el metal precioso.\n\nA lo largo de la historia, el color dorado ha simbolizado la abundancia, la riqueza y el poder, siendo el oro uno de los metales más preciados y acuñado en monedas como valor patrón.\n\nSin embargo, la fascinación áurea ha trascendido su relación simbólica con el poder y la riqueza.\n\nAntes de su valor comercial, los pueblos de la América precolombina utilizaron el oro con fines espirituales y ceremoniales.\n\nAsí, mientras que el \"dorado sabio\" representaba un espectro de colores que elevaba los espíritus a estadios superiores de consciencia, la alquimia europea creía que el oro era el más perfecto de los metales al contener una \"esencia vital\" única.\n\nLa ansiada transmutación del plomo en oro era, para esta protociencia, una metáfora perfecta de la salida de las tinieblas del alma humana.\n\nDorados también se representan los halos de santidad, la manzana de la discordia que portaba Eris, los orbes solares de algunos dioses egipcios como Ra, o la piel de Chaitania en India.\n\nDesde tiempos inmemoriales se han adornado los instrumentos musicales con oro.\n\nApolo tocaba la cítara, Afrodita la flauta y Orfeo la lira, doradas todas ellas. Sus sonidos divinos obraban milagros.\n\nEl uso de esta tonalidad perdura en nuestros días en los instrumentos de viento y percusión a través del latón.",
+  "bloques_final": []
+}

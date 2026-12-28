@@ -1,0 +1,405 @@
+{
+ "fechas": [
+  {
+   "fecha": "2027-05-15",
+   "texto": "“RAPSODIA. Fantasía subterránea” de Ana Morales. Centre Culturel Peyuco Duhart, Saint Jean de Luz, France.",
+   "enlace": "https://www.scenenationale.fr/spectacle/rapsodia-fantasia-subterranea-ana-morales"
+  },
+  {
+   "fecha": "2027-03-18",
+   "texto": "“Lake Machine” con MariPaula compañía de danza. Gran Teatre D’elx, Elche.",
+   "enlace": "https://www.vivaticket.com/es/ticket/lake-machine-maripaula-danza/18504"
+  },
+  {
+   "fecha": "2027-03-17",
+   "texto": "“RAPSODIA. Fantasía subterránea” de Ana Morales. dFERIA, Teatro Victoria Eugenia, San Sebastián.",
+   "enlace": "https://www.kulturklik.euskadi.eus/evento/2027/03/17/rapsodia-fantasia-subterranea/webkklik00-detalle/es/"
+  },
+  {
+   "fecha": "2027-01-20",
+   "texto": "Escucha Gustosa con José Venditti. Infinito Delicias, Madrid.",
+   "enlace": "https://www.infinitodelicias.com/es/agenda/escucha-gustosa-jose-venditti"
+  },
+  {
+   "fecha": "2026-12-04",
+   "texto": "Estreno “Bestia CarneValle” con MariPaula. C.C. Ramón Pelayo, Cantabria."
+  },
+  {
+   "fecha": "2026-10-09",
+   "texto": "“GAMMA” AV/Live por José Venditti & Marta Verde, Auditorio del Museo del Prado. Flipas Festival."
+  },
+  {
+   "fecha": "2026-10-04",
+   "texto": "“RAPSODIA. Fantasía subterránea” de Ana Morales. Gijón."
+  },
+  {
+   "fecha": "2026-10-02",
+   "texto": "“GAMMA” AV/Live por José Venditti & Marta Verde, AAVISTUS Festival. Helsinki, Finland."
+  },
+  {
+   "fecha": "2026-09-13",
+   "texto": "“RAPSODIA. Fantasía subterránea” de Ana Morales. Bienal de Flamenco, Sevilla."
+  },
+  {
+   "fecha": "2026-07-05",
+   "etiqueta": "02.07 to 05.07.2026",
+   "texto": "“El Calentamiento” con Checho Tamayo, Theater der Welt, Chemnitz. Germany."
+  },
+  {
+   "fecha": "2026-07-05",
+   "texto": "“Donde termina el cuerpo”, Theater der Welt, Chemnitz. Germany."
+  },
+  {
+   "fecha": "2026-07-01",
+   "texto": "Estreno de “GAMMA” AV/Live por José Venditti & Marta Verde, Curtocircuito, Santiago de Compostela."
+  },
+  {
+   "fecha": "2026-06-19",
+   "etiqueta": "18/19.06.2026",
+   "texto": "“Lake Machine” con MariPaula compañía de danza. Conde Duque, Madrid."
+  },
+  {
+   "fecha": "2026-05-30",
+   "texto": "Secuencia XIII. Fundación Cerezales, León."
+  },
+  {
+   "fecha": "2026-05-09",
+   "texto": "“Prima Materia” de José Venditti & Marta Verde, (IN)VISUAL, A Coruña."
+  },
+  {
+   "fecha": "2026-05-07",
+   "texto": "RCA Porto, Oporto, Portugal."
+  },
+  {
+   "fecha": "2026-03-22",
+   "texto": "“Lake Machine” con MariPaula compañía de danza. Dansa Metropolitano, Terrassa."
+  },
+  {
+   "fecha": "2026-03-20",
+   "texto": "José Venditti & Arvin Dola. Sala Taro, Barcelona."
+  },
+  {
+   "fecha": "2026-03-07",
+   "texto": "Live at Espacio Vacio Showcase. Espacio Perpendicular, Madrid."
+  },
+  {
+   "fecha": "2026-01-29",
+   "texto": "Carta Blanca x José Venditti & Javi Cruz. ACME, Madrid"
+  },
+  {
+   "fecha": "2025-11-28",
+   "texto": "‘Límite Fantasma’ feat Oscar Vincentelli. Live A/V en Márgenes Festival, Madrid."
+  },
+  {
+   "fecha": "2025-11-22",
+   "texto": "‘Prima Materia’ feat Marta Verde. Es Baluard Museu, Mallorca."
+  },
+  {
+   "fecha": "2025-09-13",
+   "texto": "Estreno “Lake Machine” feat. MariPaula compañía de danza. Palacio de Festivales de Cantabria, Santander."
+  },
+  {
+   "fecha": "2025-09-07",
+   "etiqueta": "18,19,20,25,26,27 de Julio/ 3,4,5,6,7 de Septiembre 2025",
+   "texto": "‘Tiempo Villas’ una performance sonora para Once Villas de la Comunidad de Madrid. Dentro del programa ‘Arte Vivo en las Villas’ de La Juan Gallery."
+  },
+  {
+   "fecha": "2025-07-12",
+   "texto": "‘Espectro Dorado’ feat. Marta Verde, Eufonic Festival."
+  },
+  {
+   "fecha": "2025-06-12",
+   "texto": "‘Prima Materia’ feat. Marta Verde, Modo Avión, Cines Paz, Madrid."
+  },
+  {
+   "fecha": "2025-05-25",
+   "texto": "‘Música Expandida’, taller sonoro para niñxs. Círculo de Bellas Artes, Madrid."
+  },
+  {
+   "fecha": "2025-04-14",
+   "texto": "‘Espectro Dorado’ feat. Marta Verde, DANTZ Congress, Kursaal, San Sebastian."
+  },
+  {
+   "fecha": "2024-12-28",
+   "texto": "‘Instrumentos Imposibles’, Taller sonoro para niños, Circulo de Bellas Artes, Madrid."
+  },
+  {
+   "fecha": "2024-12-14",
+   "texto": "‘Donde termina el cuerpo’ - Sax performance. Alimentación Mingh Zhu, Madrid."
+  },
+  {
+   "fecha": "2024-12-05",
+   "etiqueta": "4&5.12.2024",
+   "texto": "‘Lake’ feat. MariPaula. CondeDuque, Madrid."
+  },
+  {
+   "fecha": "2024-10-28",
+   "texto": "‘Espectro Dorado’ feat. Marta Verde, Teatros del Canal. 25 aniversario AAI."
+  },
+  {
+   "fecha": "2024-07-26",
+   "texto": "‘Espectro Dorado’ feat. Marta Verde. Espacio Tangente, Burgos."
+  },
+  {
+   "fecha": "2024-07-18",
+   "texto": "‘Espectro Dorado’ feat. Marta Verde. Lugo."
+  },
+  {
+   "fecha": "2024-07-04",
+   "texto": "Presentación álbum + charla + showcase ‘Espectro Dorado’. Ateneo La Maliciosa, Madrid."
+  },
+  {
+   "fecha": "2024-06-27",
+   "texto": "‘Espectro Dorado’ en Gala Premios We:Now"
+  },
+  {
+   "fecha": "2024-06-22",
+   "texto": "‘Espectro Dorado’ feat. Marta Verde. RZM Festival, Girona."
+  },
+  {
+   "fecha": "2024-05-18",
+   "etiqueta": "17/18.05.2024",
+   "texto": "Workshop “Música Expandida”. Escuela Canela, Madrid."
+  },
+  {
+   "fecha": "2024-04-20",
+   "texto": "‘Espectro Dorado’ Showcase y presentación Vinilo. Libreria “El jardín secreto”, Plasencia."
+  },
+  {
+   "fecha": "2024-03-01",
+   "texto": "Estreno en Madrid de ‘Espectro Dorado’ feat. Marta Verde. Teatro Replika, Madrid."
+  },
+  {
+   "fecha": "2023-12-16",
+   "texto": "Taller sonoro para niños, Brocolli Verbena, Madrid."
+  },
+  {
+   "fecha": "2023-12-08",
+   "texto": "Lake Machines feat. Mari Paula, Santander."
+  },
+  {
+   "fecha": "2023-12-01",
+   "texto": "Sesión de escucha a oscuras en From Darkness With Love, La Hipoteca, Madrid."
+  },
+  {
+   "fecha": "2023-10-27",
+   "texto": "“Donde termina el cuerpo”, performance para Pneuma, acústicas regenerativas, Centro Párraga, Murcia."
+  },
+  {
+   "fecha": "2023-10-05",
+   "texto": "Espectro Dorado. A/V performance feat. Marta Verde at Igrexa de Universidade, Festival Curtocircuito, Santiago Compostela"
+  },
+  {
+   "fecha": "2023-04-30",
+   "texto": "D’Oro. A/V performance for quadraphony at Santo Domingo’s Church in Tui, PlayDoc Festival. Feat. Marta Verde."
+  },
+  {
+   "fecha": "2023-03-11",
+   "texto": "Omen a/v Live feat. Marta Verde. Huesca."
+  },
+  {
+   "fecha": "2022-11-23",
+   "texto": "Performance sonoro y visual colectivo feat. Marta Verde, Evan If, Itxaso Navarro y compañía de danza MariPaula.Centro Botín, Santander."
+  },
+  {
+   "fecha": "2022-09-08",
+   "texto": "Omen a/v Live feat. Marta Verde. Festival “Hágase la Luz”, Santander."
+  },
+  {
+   "fecha": "2022-06-02",
+   "texto": "Omen a/v Live + charla feat. Marta Verde. Circo Price, Festival El Sol, Madrid."
+  },
+  {
+   "fecha": "2022-05-27",
+   "texto": "Live-Cinema for “Que viva México!” by Serge Eisenstein, Casa México, Madrid."
+  },
+  {
+   "fecha": "2022-03-19",
+   "texto": "Concerto para plantas feat. Institute for Postnatural Studies. Sala de Arte Joven de la Comunidad de Madrid."
+  },
+  {
+   "fecha": "2022-03-12",
+   "texto": "Omen. a/v Live feat. Marta Verde. InSonora, Teatro Réplika, Madrid."
+  },
+  {
+   "fecha": "2021-12-15",
+   "texto": "Impro live feat. Marta Verde & Evan If. Imagen Cafe, Barcelona."
+  },
+  {
+   "fecha": "2021-11-19",
+   "texto": "Live Cinema for Dear Werner. Caixa Forum, Zaragoza."
+  },
+  {
+   "fecha": "2021-11-13",
+   "texto": "Omen. a/v Live feat. Marta Verde. Volumens, Valencia."
+  },
+  {
+   "fecha": "2021-10-31",
+   "texto": "Omen. a/v Live feat. Marta Verde. Sinsal, MARCO, Vigo."
+  },
+  {
+   "fecha": "2021-09-11",
+   "texto": "Performance feat. Javi Cruz. Museo Nacional Reina Sofia, Madrid."
+  },
+  {
+   "fecha": "2021-08-25",
+   "texto": "Live Cinema for Dear Werner. Caixa Forum, Barcelona."
+  },
+  {
+   "fecha": "2021-05-22",
+   "texto": "Omen. a/v Live feat. Marta Verde. Festival Ull Nu, Andorra."
+  },
+  {
+   "fecha": "2021-05-21",
+   "texto": "Live Cinema for Dear Werner. Festival Periferias, Huesca."
+  },
+  {
+   "fecha": "2021-05-06",
+   "texto": "Omen. a/v Live feat. Marta Verde. Teatro Leal. Festival NUMA Circuit, Tenerife."
+  },
+  {
+   "fecha": "2021-05-06",
+   "texto": "Workshop a/v Live feat. Marta Verde. Festival NUMA Circuit, Tenerife."
+  },
+  {
+   "fecha": "2021-02-05",
+   "texto": "Live Cinema for Dear Werner. Cinemascore, Castellón."
+  },
+  {
+   "fecha": "2020-11-19",
+   "texto": "“Dear Werner”, premiere & talk in cinemas. Cines Renoir Princesa, Madrid."
+  },
+  {
+   "fecha": "2020-11-11",
+   "texto": "Live Cinema Dear Werner. Conde Duque, Madrid."
+  },
+  {
+   "fecha": "2020-11-08",
+   "texto": "Live Cinema Dear Werner. Festival de cine de Sevilla."
+  },
+  {
+   "fecha": "2020-10-30",
+   "texto": "Impro a/v Live with Marta Verde. Festival Ensolab, Alicante."
+  },
+  {
+   "fecha": "2020-07-25",
+   "texto": "Concerto para Plantas feat. Institute of postnatural studies. La Casa Encendida, Madrid."
+  },
+  {
+   "fecha": "2020-02-15",
+   "texto": "Impro a/v Live with Marta Verde. CasaBanchel, Madrid."
+  },
+  {
+   "fecha": "2020-02-07",
+   "texto": "ARCANO II A/V Live with Marta Verde. MediaLab Prado, Madrid."
+  },
+  {
+   "fecha": "2019-11-24",
+   "texto": "Concerto para plantas. ESPACIO IEP. C/Pilarica 81"
+  },
+  {
+   "fecha": "2019-11-17",
+   "texto": "Live-Cinema for Juha (Aki Kaurismäki). Tabakalera, San Sebastian."
+  },
+  {
+   "fecha": "2019-11-02",
+   "texto": "ARCANO II A/V Live with Marta Verde. Teatro Replika, Madrid."
+  },
+  {
+   "fecha": "2019-10-03",
+   "texto": "El Intruso, Madrid."
+  },
+  {
+   "fecha": "2019-06-13",
+   "texto": "Live-Cinema for Juha (Aki Kaurismäki). Círculo de Bellas Artes, Madrid."
+  },
+  {
+   "fecha": "2019-04-05",
+   "texto": "La Pascasia, Medellín. Colombia"
+  },
+  {
+   "fecha": "2018-11-17",
+   "texto": "Heritage Space, Hanoi. Vietnam"
+  },
+  {
+   "fecha": "2018-11-03",
+   "texto": "The Cave, Taichung. Taiwan."
+  },
+  {
+   "fecha": "2018-10-29",
+   "texto": "Taipei Community Radio. Taiwan."
+  },
+  {
+   "fecha": "2018-09-08",
+   "texto": "MOUTOU, Kuala Lumpur. Malaysia."
+  },
+  {
+   "fecha": "2018-06-23",
+   "texto": "Grafik Cafe, Udon Thani. Thailand"
+  },
+  {
+   "fecha": "2018-05-25",
+   "texto": "Meta House. Phnom Penh, Cambodia."
+  },
+  {
+   "fecha": "2017-12-15",
+   "texto": "Barcelona. Telenoika"
+  },
+  {
+   "fecha": "2017-11-05",
+   "texto": "Madrid, Media Lab Prado."
+  },
+  {
+   "fecha": "2017-10-28",
+   "texto": "Valladolid. SEMINCI."
+  },
+  {
+   "fecha": "2017-10-20",
+   "texto": "Valencia. INTRAMURS."
+  },
+  {
+   "fecha": "2017-09-29",
+   "texto": "Waterford (Ireland). Sonic Dreams Festival."
+  },
+  {
+   "fecha": "2017-05-27",
+   "texto": "Pontevedra. Liceo Mutante."
+  },
+  {
+   "fecha": "2017-05-19",
+   "texto": "Madrid. LUZ NEGRA, Club10"
+  },
+  {
+   "fecha": "2017-03-24",
+   "texto": "Madrid. La Quinta del Sordo."
+  },
+  {
+   "fecha": "2017-01-14",
+   "texto": "Burgos. Dual Club, Espacio Tangente."
+  },
+  {
+   "fecha": "2016-12-10",
+   "texto": "Barcelona. Cara B."
+  },
+  {
+   "fecha": "2016-11-27",
+   "texto": "Madrid. Vaciador 34."
+  },
+  {
+   "fecha": "2016-09-09",
+   "texto": "Santiago de Compostela. WOS Festival."
+  },
+  {
+   "fecha": "2016-07-28",
+   "texto": "Madrid. Moroder Sound Club."
+  },
+  {
+   "fecha": "2016-04-04",
+   "texto": "Madrid. La Quinta del Sordo."
+  },
+  {
+   "fecha": "2015-10-25",
+   "texto": "Badajoz. Lafábrikadetodalavida"
+  }
+ ]
+}

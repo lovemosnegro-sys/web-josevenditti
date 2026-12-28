@@ -1,0 +1,25 @@
+{
+  "titulo": "Music for ‘Echoes’ by Idoia Rodriguez & LA Contemporary Dance Company",
+  "nombre_menu": "Music for LA Contemporary Dance Company",
+  "nombre_disco": "",
+  "en_proyectos": true,
+  "en_discografia": false,
+  "orden": 220,
+  "color": "#fbfbff",
+  "imagen_raton": "/imagenes/raton-music-for-la-contemporary-dance-company.webp",
+  "subtitulo": "*Music & Sound Design by José Venditti*",
+  "creditos": "Collaborative project: José Venditti, Idoia Rodriguez, Jamila Glass for LA Contemporary Dance Company.  \nDate: 2025",
+  "bloques": [
+    {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=l0deE592EvE"
+    },
+    {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=NmMLaBYqALE"
+    }
+  ],
+  "texto_en": "***ECHOES*** **is a piece for the L.A. Contemporary Dance Company by Spanish choreographer Idoia Rodríguez, featuring original music by Madrid-based composer and sound designer José Venditti.**\n\nIn December 2024, the L.A. Contemporary Dance Company carried out a dance and film residency with Spain-based choreographer Idoia Rodríguez to develop a new creation.\n\nThe residency culminated in a dance film directed by LACDC’s artistic director, Jamila Glass, featuring original music and sound design by José Venditti.\n\nAs part of this choreographic exploration, *ECHOES* emerges as a piece that delves into the tension between inner vulnerability and the need for external protection, using a powerful and visceral physical language.\n\nTo enhance this narrative, a musical composition and sound design were developed to interact with the movement, constructing sonic landscapes that amplify the energy and emotional weight of the choreography.\n\nThe music becomes an extension of the bodies on stage, generating an immersive atmosphere where the boundaries between sound and movement blur, enveloping the audience in an intense and contrasting sensory experience.",
+  "texto_es": "***ECHOES*** **es una pieza para LA Contemporary Dance Company de la coreógrafa española Idoia Rodríguez, con música original del compositor y diseñador sonoro José Venditti.**\n\nEn diciembre de 2024, LA Contemporary Dance Company llevó a cabo una residencia de danza y cine con la coreógrafa Idoia Rodríguez, con sede en España, para el desarrollo de una nueva creación.\n\nLa residencia culminó en un dance film dirigido por la directora artística de LACDC, Jamila Glass, y música y diseño sonoro original de José Venditti.\n\nDentro de esta exploración coreográfica, *ECHOES* emerge como una pieza que profundiza en la tensión entre la vulnerabilidad interna y la necesidad de protección externa, utilizando un lenguaje físico poderoso y visceral.\n\nPara potenciar esta narrativa, se desarrolló una composición musical y un diseño sonoro que dialogan con el movimiento, construyendo paisajes sonoros que amplifican la energía y la carga emocional de la coreografía.\n\nLa música se convierte en una extensión de los cuerpos en escena, generando una atmósfera inmersiva donde los límites entre sonido y movimiento se desdibujan, envolviendo al espectador en una experiencia sensorial intensa y contrastante.",
+  "bloques_final": []
+}

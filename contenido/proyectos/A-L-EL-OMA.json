@@ -1,0 +1,37 @@
+{
+  "titulo": "√ÅL ∆EL ØMÅ®",
+  "nombre_menu": "√ÅL ∆EL ØMÅ®",
+  "nombre_disco": "",
+  "en_proyectos": true,
+  "en_discografia": false,
+  "orden": 30,
+  "color": "#cdcdcd",
+  "imagen_raton": "/imagenes/raton-a-l-el-oma.webp",
+  "subtitulo": "Live-Cinema tribute to Spanish artist José Val del Omar presented at Valladolid International Film Festival, SEMINCI.",
+  "creditos": "Collaborative project: José Venditti, Marta Verde.  \nDate: 2017",
+  "bloques": [
+    {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=x9X2AqFR6nk"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/a-l-el-oma-01.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/a-l-el-oma-02.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/a-l-el-oma-03.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/a-l-el-oma-04.jpg"
+    }
+  ],
+  "texto_en": "José Val del Omar was one of the most transcendent experimental film directors of the second half of the 20th century in Spain.\n\nIn 1928 he already anticipated several of his most characteristic techniques, including the “desbordamiento apanorámico de la imagen“ outside the limits of the screen and the concept of “tactile vision”.  \nThese techniques, and those of the “diaphonic sound” and other explorations in the sound field, would apply them in his Elemental Triptych of Spain, started in 1952 and only concluded posthumously.\n\nThe piece √ÅL ∆EL ØMÅ®, developed by the interactive artist Marta Verde and José Venditti, is a reinterpretation of both visual and sound techniques created by the director and inventor, from a digital perspective, using contemporary techniques and resources.\n\nA personal tribute that was presented in the LAVA space, within the framework of the International Film Week of Valladolid, SEMINCI.\n\n---\n\n## **Press:**\n\n## [Neo2](http://www.neo2.es/blog/2017/10/bitlav-ciclo-de-live-cinema/#)\n\n## [VjSpain](http://vjspain.com/blog/2017/10/06/seminci-live-cinema-2017/)\n\n## [Último Cero](http://ultimocero.com/seminci2017/2017/09/21/el-cine-en-vivo-estara-presente-en-la-62-edicion-de-la-seminci/)\n\n## [mondosonoro](http://www.mondosonoro.com/noticias-actualidad-musical/seminci-live-cinema/)\n\n## [rockthebestmusic](http://rockthebestmusic.com/2017/10/ciclo-live-cinema-la-seminci-nuevas-experiencias-audiovisuales-relativas-al-cine.html)",
+  "texto_es": "José Val del Omar fue uno de los más transcendentes directores de cine experimental de la segunda mitad del siglo 20 en España.\n\nEn 1928 anticipó ya varias de sus técnicas más características, incluyendo el ''desbordamiento apanorámico de la imagen'' fuera de los límites de la pantalla y el concepto de ''visión táctil''.\n\nDichas técnicas, y las del ''sonido diafónico'' y otras exploraciones en el campo sonoro, las aplicaría en su Tríptico Elemental de España, iniciado en 1952 y sólo concluido póstumamente.\n\nLa pieza √ÅL ∆EL ØMÅ®, desarrollada por la artista interactiva Marta Verde y José Venditti, es una reinterpretación de las técnicas tanto visuales como sonoras creadas por el director e inventor, desde una perspectiva digital, utilizando técnicas y recursos contemporáneos.\n\nUn homenaje personal que fue presentado en el espacio LAVA, en el marco de la Semana Internacional de Cine de Valladolid, SEMINCI.\n\n---\n\n## **Prensa:**\n\n## [Neo2](http://www.neo2.es/blog/2017/10/bitlav-ciclo-de-live-cinema/#)\n\n## [VjSpain](http://vjspain.com/blog/2017/10/06/seminci-live-cinema-2017/)\n\n## [Último Cero](http://ultimocero.com/seminci2017/2017/09/21/el-cine-en-vivo-estara-presente-en-la-62-edicion-de-la-seminci/)\n\n## [mondosonoro](http://www.mondosonoro.com/noticias-actualidad-musical/seminci-live-cinema/)\n\n## [rockthebestmusic](http://rockthebestmusic.com/2017/10/ciclo-live-cinema-la-seminci-nuevas-experiencias-audiovisuales-relativas-al-cine.html)",
+  "bloques_final": []
+}

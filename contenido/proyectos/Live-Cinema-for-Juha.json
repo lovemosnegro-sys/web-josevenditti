@@ -1,0 +1,34 @@
+{
+  "titulo": "Live-Cinema for Juha",
+  "nombre_menu": "Live-Cinema for Juha",
+  "nombre_disco": "",
+  "en_proyectos": true,
+  "en_discografia": false,
+  "orden": 40,
+  "color": "#fac98f",
+  "imagen_raton": "/imagenes/raton-live-cinema-for-juha.webp",
+  "subtitulo": "Live Sound & Music for the film Juha (1999) by Aki Kaurismaki",
+  "creditos": "Solo project for Circulo de Bellas Artes Madrid & Tabakalera Donosti.  \nDate: 2019",
+  "bloques": [
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/live-cinema-for-juha-01.jpg"
+    },
+    {
+      "tipo": "galeria",
+      "imagenes": [
+        "/imagenes/live-cinema-for-juha-02.jpg",
+        "/imagenes/live-cinema-for-juha-03.jpg",
+        "/imagenes/live-cinema-for-juha-04.jpg",
+        "/imagenes/live-cinema-for-juha-05.jpg"
+      ]
+    },
+    {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=lH1sL_KGCN0"
+    }
+  ],
+  "texto_en": "On June 13, 2019, during the FILMADRID film festival, the music and sound session by José Venditti of the film Juha (1999), by Aki Kaurismaki, was released.\n\nIn an attempt to get away from the original intention of the original soundtrack, José performed live music for Juha as a new layer of content in constant dialogue with the images.\n\nThe music and sounds sometimes worked in sync and rhythm with the images; and sometimes asynchronous and random.\n\nThe harmonies and melodies associated in a preconceived way with certain emotions present in the images, were deconstructed and relocated with the intention of generating new meanings in the film.\n\nThe sound work was done by combining pre-recorded sound and musical elements and live performance with modular synthesizer, saxophone, and contact microphones connected to percussive objects.",
+  "texto_es": "El 13 de Junio de 2019 , en el marco del festival de cine FILMADRID se estrenó la sesión de música y sonorización por José Venditti de la película Juha(1999), de Aki Kaurismaki dentro del ciclo Vanguardias Live.\n\nEn un intento de alejarse de la intencionalidad original de la banda sonora de la película, José realizó la sonorización de Juha como una nueva capa de contenido en diálogo constante con las imágenes.\n\nLas músicas y los sonidos funcionaban a veces en sincronía y ritmo con las imágenes; y a veces asincrónicos y aleatorios.\n\nLas armonías y melodías asociadas de manera preconcebida con ciertas emociones presentes en las imágenes, fueron deconstruidas y reubicadas con la intención de generar nuevos planos de significado en el film.\n\nEl trabajo de sonorización se realizó mediante la combinación de elementos sonoros y musicales pregrabados y ejecución en directo con sintetizador modular, saxofón, y micrófonos de contacto conectados a objetos percutivos.",
+  "bloques_final": []
+}

@@ -1,0 +1,28 @@
+{
+  "titulo": "Miradas Sonoras",
+  "nombre_menu": "Miradas Sonoras",
+  "nombre_disco": "",
+  "en_proyectos": true,
+  "en_discografia": false,
+  "orden": 50,
+  "color": "#ffd2d2",
+  "imagen_raton": "/imagenes/raton-miradas-sonoras.webp",
+  "subtitulo": "Workshop and soundwalk through the Intangibles exhibition from Fundación Telefónica to imagine and create soundscapes that help to experience twelve artworks by nine artists from a sound perspective.",
+  "creditos": "Solo project for Espacio Fundación Telefónica  \nDate: 2019-2020",
+  "bloques": [
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/miradas-sonoras-01.jpg"
+    },
+    {
+      "tipo": "galeria",
+      "imagenes": [
+        "/imagenes/miradas-sonoras-02.jpg",
+        "/imagenes/miradas-sonoras-03.jpg"
+      ]
+    }
+  ],
+  "texto_en": "What does a painting sound like? What soundscape did the artists listen to while creating an artwork? How can we represent or reinterpret artworks through sounds?\n\nIn today's times where images are continuously present and are the hegemonic form of analysis and information, sounds can offer us new perspectives when it comes to understanding and experiencing art.\n\nIn the “Miradas Sonoras” workshop, we will work from a sound perspective with twelve paintings by nine most significant artists of the Telefónica Collection –Joaquín Torres García, Roberto Matta, Juan Gris, René Magritte, Paul Delvaux, Eduardo Chillida, María Blanchard and Antoni Tàpies–\n\nWe will learn to imagine and create soundscapes that help us to experience each work from listening, through field recording techniques, composition and editing of sound pieces.\n\nWe will also make sound walks touring the exhibition and listening to a soundscape of each painting created by the artist and teacher of the workshop.\n\n---\n\n## [More Info & Reservation HERE.](https://espacio.fundaciontelefonica.com/evento/miradas-sonoras/)",
+  "texto_es": "¿Cómo suena una obra pictórica? ¿Qué paisaje sonoro escuchaban los artistas mientras creaban una obra? ¿Cómo podemos representar o reinterpretar obras de arte a través de los sonidos?\n\nEn los tiempos actuales donde las imágenes están continuamente presentes y son la forma hegemónica de análisis e información, los sonidos pueden ofrecernos nuevas perspectivas a la hora de comprender y experimentar el arte.\n\nEn el taller Miradas Sonoras, trabajaremos con doce obras de nueve artistas más significativos de la Colección Telefónica –Joaquín Torres García, Roberto Matta, Juan Gris, René Magritte, Paul Delvaux, Eduardo Chillida, María Blanchard y Antoni Tàpies– desde una perspectiva sonora.\n\nAprenderemos a imaginar y crear paisajes sonoros que nos ayuden a experimentar cada obra desde la escucha, a través de técnicas de *field recording*, composición y edición de piezas sonoras.\n\nRealizaremos también paseos sonoros recorriendo la exposición y escuchando un paisaje sonoro de cada obra creado por el artista y docente del taller José Venditti.\n\n---\n\n## [Más información y reserva AQUÍ.](https://espacio.fundaciontelefonica.com/evento/miradas-sonoras/)",
+  "bloques_final": []
+}

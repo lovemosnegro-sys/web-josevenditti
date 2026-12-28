@@ -1,0 +1,110 @@
+{
+  "nombre": "José Venditti",
+  "presentacion": "is a composer and sound artist based in Madrid.\n\nWhat you are reading is an artist statement where I have to talk about myself in the third person.\n\nArtist statements are a jail, don´t be a prisoner.",
+  "descripcion_google": "José Venditti, composer and sound artist based in Madrid. Live audiovisual performances, saxophone, modular synthesis, field recordings, and music for dance and film.",
+  "banda_texto": "New Interview at",
+  "banda_enlace_texto": "SONA ZONORA",
+  "banda_enlace": "https://www.youtube.com/watch?v=5OcuvSdt1kM",
+  "titulo_lugares": "I’ve been performing live shows and exhibiting projects at",
+  "imagen_portada": "/imagenes/portada.jpg",
+  "enlace_portada": "/GAMMA",
+  "imagen_nombre": "/imagenes/raton-jose-venditti.webp",
+  "lugares": [
+    {
+      "texto": "Museo del Prado",
+      "enlace": "/GAMMA"
+    },
+    {
+      "texto": "Museo Centro de Arte Reina Sofia",
+      "enlace": "/GAMMA"
+    },
+    {
+      "texto": "Teatros del Canal",
+      "enlace": "https://www.instagram.com/p/DBtwJqsK2CG/?igsh=MWUzamg3M2pqYTNkdw=="
+    },
+    {
+      "texto": "Teatro Circo Price",
+      "enlace": "https://www.instagram.com/p/Ce03YrKjf-Y/"
+    },
+    {
+      "texto": "C. Cultura Contemporánea CondeDuque",
+      "enlace": "https://www.condeduquemadrid.es/actividades/dear-werner-walking-cinema"
+    },
+    {
+      "texto": "Kursaal San Sebastian - Dantz Congress"
+    },
+    {
+      "texto": "La Casa Encendida",
+      "enlace": "https://www.youtube.com/watch?v=lZrclNJW7xM"
+    },
+    {
+      "texto": "Espacio Fundación Telefónica",
+      "enlace": "https://espacio.fundaciontelefonica.com/evento/miradas-sonoras/"
+    },
+    {
+      "texto": "Circulo de Bellas Artes de Madrid",
+      "enlace": "https://filmadrid.com/producto/juha/"
+    },
+    {
+      "texto": "Media Lab Prado",
+      "enlace": "https://www.medialab-prado.es/actividades/diseno-de-visuales-creativas"
+    },
+    {
+      "texto": "Tabakalera Donosti",
+      "enlace": "https://www.tabakalera.eus/en/juha-aki-kaurismaki-finland-1999-78"
+    },
+    {
+      "texto": "SEMINCI Valladolid",
+      "enlace": "http://www.mindies.es/2017/10/la-seminci-programa-ciclo-live-cinema/"
+    },
+    {
+      "texto": "Museo de la Memoria Montevideo"
+    },
+    {
+      "texto": "Heritage Space Hanoi",
+      "enlace": "https://hanoigrapevine.com/2018/11/sonic-dreams-audio-visual-live-show/"
+    },
+    {
+      "texto": "Meta House Phnom Penh"
+    },
+    {
+      "texto": "Sonic Dreams Festival Ireland"
+    },
+    {
+      "texto": "Wos Festival Santiago"
+    },
+    {
+      "texto": "Intramurs Valencia"
+    },
+    {
+      "texto": "Taipei Community Radio"
+    },
+    {
+      "texto": "Teatro Replika"
+    },
+    {
+      "texto": "La Pascasia Medellin"
+    },
+    {
+      "texto": "MOUTOU Kuala Lumpur"
+    }
+  ],
+  "redes": [
+    {
+      "texto": "Instagram",
+      "enlace": "https://www.instagram.com/jose_venditti/"
+    },
+    {
+      "texto": "Bandcamp",
+      "enlace": "https://josevenditti.bandcamp.com/music"
+    },
+    {
+      "texto": "Spotify",
+      "enlace": "https://open.spotify.com/artist/6HKBcFMilD9ZegKhhdf2OL?si=iGvnzrPWRn6c0x05dMlGOA"
+    },
+    {
+      "texto": "Mail",
+      "enlace": "mailto:lovemosnegro@gmail.com"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "titulo": "Tiempo Villas",
+  "nombre_menu": "Tiempo Villas",
+  "nombre_disco": "",
+  "en_proyectos": true,
+  "en_discografia": false,
+  "orden": 230,
+  "color": "#c96f42",
+  "imagen_raton": "/imagenes/raton-tiempo-villas.jpg",
+  "subtitulo": "*Performance & Soundscape*",
+  "creditos": "Para Arte Vivo en la Plaza de la Comunidad de Madrid, comisionado por La Juan Gallery.",
+  "bloques": [
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/tiempo-villas-01.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/tiempo-villas-02.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/tiempo-villas-03.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/tiempo-villas-04.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/tiempo-villas-05.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/tiempo-villas-06.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/tiempo-villas-07.jpg"
+    }
+  ],
+  "texto_en": "**\"Tiempo Villas\" is an itinerant sound creation project designed to build a network of acoustic memories in transit.**\n\nOver eleven days, sound artist **José Venditti** records the everyday sounds of each town—environmental textures, voices, gestures, objects, landscapes—which are transformed into a sound piece the following day and presented live at the next location on the route.\n\nEach listening session is, therefore, the echo of another place: one town sounding within another, a sensitive delay that forges links between territories through sound. Only the first day begins with a pre-recorded session; from then on, the chain is activated, creating a rhythm of successive resonances.\n\nRather than simply representing each location, **\"Tiempo Villas\"** proposes that they speak through one another, composing a sonic geography that challenges the logic of the center and highlights a dedicated time for listening, art, and the commons.\n\n<small>*A project curated by*</small> <small>***La Juan Gallery***</small> <small>*with the support of the*</small> <small>***Community of Madrid***</small><small>*.*</small>",
+  "texto_es": "*“Tiempo Villas\" es un proyecto de creación sonora itinerante para construir una red de memorias acústicas en tránsito.*\n\nDurante once días, el artista sonoro José Venditti graba los sonidos cotidianos de cada villa —texturas del entorno, voces, gestos, objetos, paisajes— que se transforman en una pieza sonora al día siguiente, presentada en vivo en la siguiente localidad del recorrido.\n\nCada sesión de escucha es, por tanto, el eco de otro lugar: una villa que suena en otra, un retardo sensible que crea vínculos entre territorios a través del sonido. Solo la primera jornada parte de una grabación anticipada; a partir de ahí, la cadena se activa, generando un ritmo de resonancias sucesivas.\n\nMás que representar cada lugar, \"Tiempo Villas\" propone que unos hablen a través de otros, componiendo una geografía sonora que desafía las lógicas del centro y pone en valor un tiempo propio para la escucha, el arte y lo común.\n\n<small>*Proyecto comisariado por la*</small> <small>***Juan Gallery***</small> <small>*con las ayudas de*</small> <small>***La Comunidad de Madrid.***</small>",
+  "bloques_final": []
+}

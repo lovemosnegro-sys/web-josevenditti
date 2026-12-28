@@ -1,0 +1,41 @@
+{
+  "titulo": "Limite Fantasma",
+  "nombre_menu": "Limite Fantasma",
+  "nombre_disco": "",
+  "en_proyectos": true,
+  "en_discografia": false,
+  "orden": 250,
+  "color": "#0080ff",
+  "imagen_raton": "/imagenes/raton-limite-fantasma.webp",
+  "subtitulo": "*AV Live-performance by José Venditti & Oscar Vincentelli*",
+  "creditos": "Collaborative project: José Venditti, Oscar Vincentelli.  \nDate: 2025",
+  "bloques": [
+    {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=JMfVe9On7AI"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/limite-fantasma-01.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/limite-fantasma-02.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/limite-fantasma-03.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/limite-fantasma-04.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/limite-fantasma-05.jpg"
+    }
+  ],
+  "texto_en": "**A dialogue between body, sound, and image.**\n\n**In** ***Límite fantasma*** **(Phantom Limit), Jose Venditti and Óscar Vincentelli merge breath and vision in a sensory experience where the human and the electronic, the visible and the audible, become blurred until they turn into a single body.**\n\nWhere does the body end?\n\nWhere does the vibration propagate and touch other ears, other bodies?\n\nIn *Límite fantasma*, the universes of Venditti and Vincentelli fuse to invite the audience to exercise their affective capacities and explore their bodily connection with sound.\n\nVenditti transforms the saxophone into a respiratory machine, an extended body that expands between the human and the electronic.\n\nVincentelli reincarnates visual archives of his deepest imaginary, creating echoes that are projected onto the sensitive matter of the image.\n\nTogether, they construct a territory where the minimal is amplified until it becomes monumental; where air turns into matter, and matter into shared space.\n\nAn exploration of the continuity between body, machine, and landscape; about the possibility that breath, light, and vibration are, in the end, one and the same body.",
+  "texto_es": "**Un diálogo entre cuerpo, sonido e imagen.**  \n**En Límite fantasma, Jose Venditti y Óscar Vincentelli funden respiración y visión en una experiencia sensorial donde lo humano y lo electrónico, lo visible y lo audible, se confunden hasta volverse un solo cuerpo.**\n\n¿Dónde termina el cuerpo?\n\n¿Dónde la vibración se propaga y toca otros oídos, otros cuerpos?\n\nEn Límite fantasma, los universos de Venditti y Vincentelli se fusionan para invitar al público a ejercitar sus capacidades afectivas y explorar su conexión corporal con el sonido.\n\nVenditti transforma el saxofón en una máquina respiratoria, un cuerpo extendido que se expande entre lo humano y lo electrónico.\n\nVincentelli reencarna archivos visuales de su imaginario más profundo, creando ecos que se proyectan en la materia sensible de la imagen.\n\nJuntos, construyen un territorio donde lo mínimo se amplifica hasta volverse monumental; donde el aire se convierte en materia, y la materia en espacio compartido.\n\nUna exploración sobre la continuidad entre cuerpo, máquina y paisaje; sobre la posibilidad de que el soplo, la luz y la vibración sean, al final, un mismo cuerpo.",
+  "bloques_final": []
+}

@@ -1,0 +1,25 @@
+{
+  "titulo": "SOLSTITIUM",
+  "nombre_menu": "Solstitium",
+  "nombre_disco": "",
+  "en_proyectos": false,
+  "en_discografia": true,
+  "orden": 160,
+  "color": "#ff4400",
+  "subtitulo": "A sound project by Benigno Moreno, José Venditti, Juan Gabriel Gutiérrez and Pablo Teijón",
+  "creditos": "Collaborative project  \nDate: 06-2020",
+  "bloques": [
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/solstitium-01.jpg",
+      "enlace": "http://solstitium.info"
+    },
+    {
+      "tipo": "texto",
+      "texto": "[CASSETTE](https://crystalmine.bandcamp.com/album/solstitum) [HERE](https://crystalmine.bandcamp.com/album/solstitum)"
+    }
+  ],
+  "texto_en": "*During this past summer solstice, on the last day before the end of the state of alarm and the entry of the new normal, we developed a collaborative remote sound project under the following rules:*\n\n*- Each member of the collective will record a 21-minute track.*\n\n*- Only a maximum of three instruments can be used per person.*\n\n*- All four tracks will be performed at 120bpm and in C # as the dominant note. - No one will listen to what the others are doing until the sharing.*\n\n*- The final piece will be the result of mixing the four tracks without modifications.*\n\n*The instruments used are:*\n\n*Benigno Moreno - Handpan and feedback*\n\n*José Venditti - Processed saxophone*\n\n*Juan Gabriel Gutiérrez - Voice, harmonics and processed harmonium*\n\n*Pablo Teijón - Processed Guembri and cowbells*\n\n---\n\n## For more information about the project [HERE](http://solstitium.info).",
+  "texto_es": "*Durante el pasado solsticio de verano, en el último día previo al fin del estado de alarma y la entrada de la nueva normalidad, desarrollamos un proyecto sonoro colaborativo a distancia bajo las siguientes reglas:*\n\n*- Cada integrante del colectivo grabará una pista de música/sonora de 21 minutos.*\n\n*- Solo se podrá utilizar un máximo de tres instrumentos por persona.*\n\n*- Las cuatro pistas se realizarán a 120bpm y en do# como nota dominante.*\n\n*- Ninguno escuchará lo que están haciendo los demás hasta la puesta en común.*\n\n*- La pieza final será el resultado de la mezcla de las cuatro pistas sin modificaciones.*\n\n*Los instrumentos utilizados son:*\n\n*Benigno Moreno - Handpan y feedback*\n\n*José Venditti - Saxofón procesado*\n\n*Juan Gabriel Gutiérrez - Voz, armónicos y armonio procesado*\n\n*Pablo Teijón - Guembri procesado y cencerros*\n\n---\n\n## Para más info del proyecto visita la [WEB](http://solstitium.info)",
+  "bloques_final": []
+}

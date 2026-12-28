@@ -1,0 +1,38 @@
+{
+  "titulo": "Madrid Oscillations",
+  "nombre_menu": "Madrid Oscillations",
+  "nombre_disco": "",
+  "en_proyectos": true,
+  "en_discografia": false,
+  "orden": 10,
+  "color": "#a2c0c1",
+  "imagen_raton": "/imagenes/raton-madrid-oscillations.webp",
+  "subtitulo": "Project In Progress",
+  "creditos": "Solo Project  \nDate: 2016",
+  "bloques": [
+    {
+      "tipo": "audio",
+      "url": "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/280147110&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true",
+      "alto": 166
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/madrid-oscillations-01.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/madrid-oscillations-02.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/madrid-oscillations-03.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/madrid-oscillations-04.jpg"
+    }
+  ],
+  "texto_en": "Madrid Oscillations is a project that pretends to show different oscillations present in the big structures of the city of Madrid through recordings made with contact microphones.\n\nThis technique is used in order to collect the sound waves that the structures themselves create, and that depend on external factors that cause them and that determine the pulse of the city.\n\nThese recordings are subsequently edited, subjectively selecting the most interesting parts, then passing the audio through resonators emphasizing the original recording and creating small sound pieces representative of each place where they have been taken.",
+  "texto_es": "Madrid Oscillations es un proyecto sonoro que muestra diferentes oscilaciones presentes en las grandes estructuras de la ciudad de Madrid mediante grabaciones realizadas con micrófonos de contacto.\n\nSe utiliza esta técnica con el fin de recoger las ondas sonoras que las propias estructuras crean por sí mismas, y que dependen de factores externos que las provocan y que determinan el pulso de la ciudad.\n\nEstas grabaciones son posteriormente editadas, seleccionando subjetivamente las partes más interesantes, pasando después los audios a través de resonadores enfatizando la grabación original y creando pequeñas piezas sonoras representativas de cada lugar donde se han tomado.",
+  "bloques_final": []
+}

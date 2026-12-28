@@ -1,0 +1,25 @@
+{
+  "titulo": "HiperObjetos",
+  "nombre_menu": "HiperObjetos",
+  "nombre_disco": "",
+  "en_proyectos": false,
+  "en_discografia": true,
+  "orden": 130,
+  "color": "#e5d6c8",
+  "subtitulo": "Digital.",
+  "creditos": "Label: Audiotalaia  \nYear: 2019",
+  "bloques": [
+    {
+      "tipo": "audio",
+      "url": "https://bandcamp.com/EmbeddedPlayer/album=2307348206/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "alto": 120
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/hiperobjetos-01.jpg"
+    }
+  ],
+  "texto_en": "José Venditti has been travelling and touring for over 6 months around Thailand, Vietnam, Malaysia, Camboya, Taiwan and Hong Kong. During this trip Venditti has been reading and researching on Timothy Morton's idea of the hyperobjects:\n\n“Hyperobjects to describe objects that are so massively distributed in time and space as to transcend spatiotemporal specificity ”\n\nInspired by it, he started to work on the four pieces here presented.  \nThe pieces have been made trying to create sonic hyperobjects assembled using recorded and found sounds and old materials form previous performances. Overall, a magma of deconstructed sax and cello loops, jungle and urban field recordings as well as de-humanized and synthesized melodies drift in space and time through this sonic collage of ideas and fleeting moments.\n\n---\n\n## All music, composed, mixed and recorded by José Venditti.\n\n## Cello (track 3) by Itxaso Navarro\n\n## Fx Voices by Paola Fernandez\n\n## Sax and Granular synth by José Venditti\n\n## Album released by [AudioTalaia](https://www.audiotalaia.net/2019/01/at091-jose-venditti-hiperobjetos.html)",
+  "texto_es": "José Venditti ha estado viajando en 2018 durante 6 meses por Tailandia, Vietnam, Malasia, Camboya, Taiwan y Hong Kong. Durante este viaje, Venditti estaba leyendo e investigando las ideas de Timothy Morton acerca de los Hiperobjetos:\n\n\"Hiperobjetos para describir objetos que han sido distribuidos de manera masiva en tiempo y espacio y que trascienden una especificidad espaciotemporal\"\n\nInspirado por ello, empezó a trabajar en las cuatro piezas que aquí se presentan. Las piezas han sido compuestas tratando de crear hiperobjetos sonoros, con fragmentos de sonidos recolectados durante el viaje, viejas grabaciones de antiguas sesiones de improvisación y nuevo material grabado.\n\nSonidos de saxofón deconstruidos y repetidos, cellos, grabaciones de jungla y ciudades y melodías emocionales sintetizadas y deshumanizadas.\n\n---\n\n## Toda la música compuesta, mezclada y grabada por José Venditti.\n\n## Cello (track 3) por Itxaso Navarro\n\n## Voces efecto por Paola Fernandez\n\n## Saxofón y sintetizador granular por José Venditti\n\n## Album editado por [AudioTalaia](https://www.audiotalaia.net/2019/01/at091-jose-venditti-hiperobjetos.html)",
+  "bloques_final": []
+}

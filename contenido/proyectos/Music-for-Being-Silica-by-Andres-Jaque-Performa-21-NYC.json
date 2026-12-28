@@ -1,0 +1,39 @@
+{
+  "titulo": "Music for Being Silica by Andrés Jaque (Performa 21, NYC)",
+  "nombre_menu": "Music for Being Silica by Andrés Jaque",
+  "nombre_disco": "",
+  "en_proyectos": true,
+  "en_discografia": false,
+  "orden": 90,
+  "color": "#ffffff",
+  "imagen_raton": "/imagenes/raton-music-for-being-silica-by-andres-jaque-p.webp",
+  "subtitulo": "Music & sound composition for the piece Being Silica created by Andrés Jaque and his Office for Political Innovation at Performa 2021 NYC.",
+  "creditos": "Curated by Charles Aubin, Senior Curator & Head of Publications, Performa Biennial 2021.",
+  "bloques": [
+    {
+      "tipo": "audio",
+      "url": "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/1186133473&color=%23eba9ff&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true",
+      "alto": 300
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/music-for-being-silica-by-andres-jaque-p-01.jpg",
+      "enlace": "https://soundcloud.com/negronegro/music-for-being-silica-by-andres-jaque_excerpt"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/music-for-being-silica-by-andres-jaque-p-02.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/music-for-being-silica-by-andres-jaque-p-03.jpg"
+    },
+    {
+      "tipo": "texto",
+      "texto": "## *Andrés Jaque (Office for Political Innovation), Being Silica (2021). Performa Commission for the Performa 2021 Biennial. Pics courtesy Walter Wlodarczyk.*"
+    }
+  ],
+  "texto_en": "*In a 45-minute-long meditative sound piece performed for an intimate audience on three consecutive mornings at the Top of the Rock, the Rockefeller Center’s observation deck, architect Andrés Jaque and his Office for Political Innovation invited spectators to sensorially experienced the interconnection of the city and the countryside, buildings and nature.*\n\n*Set up 850 feet above Fifth Avenue, in this epic achievement of the WPA era that offers sweeping views of Manhattan and its periphery, the performance examined the complex history of construction in New York.*\n\n*Gathered at dawn, the audience was invited to “attune” with their environment and study the city’s skyline, from its early skyscrapers downtown to the rise of post-war glass towers and the more recent “pencil towers.”*\n\n*Curated by Charles Aubin, Senior Curator & Head of Publications.*\n\n**ALL CREDITS:**\n\nAndrés Jaque (Office for Political Innovation): *Being Silica* is supported by Toby Devan Lewis, the Andy Warhol Foundation for the Visual Arts, the National Endowment for the Arts, a grant from Acción Cultural Española (AC/E), and the Spanish Cultural Services, Consulate of Spain New York City.\n\nIn collaboration with Paula Vilaplana and José Luis Espejo  \nWith the special participation of Doug Crowghost, Ray Kemble, Vera Scroggins, and Simone TwoShields\n\nResearch:  \nAndrés Jaque, Eno Chen, María Alejandra Linares, Jesse McCormick, Marcos Mouronte, Paula Vilaplana\n\nScientific Advisors:  \nWojciech Gajek, Ryan Schultz\n\nText Editing:  \nWalter Ancarrow, Mariana Fernández\n\nSound:  \nJosé Luis Espejo\n\nMusic:  \nJosé Venditti\n\nField Recordings:  \nGuillaume Capsowl Voisin, José Luis Espejo\n\nSeismic Records:  \nWojciech Gajek\n\nModels:  \nVILAKANG (Chije Kang, Paula Vilaplana)\n\nVideo Editing:  \nRomke Hoogwaerts\n\nStudio Recordings:  \nJohn Bravebull, Joseph Hazan\n\nTechnical Direction:  \nAndré Ferreira\n\nScenic Lead:  \nJD Fontanella\n\nAudio Engineer:  \nVincent Dee\n\nLighting Technician:  \nEdward Charrette\n\nAssistant Audio Technicians:  \nHeidi Lorentz, Mike Nelson\n\nStage Hand:  \nCorey Hucks\n\nProduction Assistant:  \nAndres Barbosa  \n\\_\\_\n\nReview [**Here**](https://metropolismag.com/viewpoints/andres-jaque-being-silica/)",
+  "texto_es": "*En una pieza sonora meditativa de 45 minutos de duración interpretada para una pequeña audiencia a lo largo de tres amaneceres consecutivos en la azotea del Rockefeller Center, el arquitecto Andrés Jaque y la Office for Political Innovation invitaron a los espectadores a experimentar sensorialmente la interconexión de la ciudad y el campo, los edificios y la naturaleza.*\n\n*Ubicado a 850 pies sobre la Quinta Avenida, en este logro épico de la era WPA que ofrece vistas panorámicas de Manhattan y su periferia, la actuación examinará la compleja historia de la construcción en Nueva York.*\n\n*Reunidos al amanecer, se invitó a la audiencia a \"sintonizarse\" con su entorno y estudiar el horizonte de la ciudad, desde sus primeros rascacielos en el centro de la ciudad hasta el surgimiento de las torres de vidrio de la posguerra y las más recientes \"torres de lápiz\".*\n\n*Curado por* *Charles Aubin, Senior Curator & Head of Publications.*\n\n**CRÉDITOS:**\n\nAndrés Jaque (Office for Political Innovation): *Being Silica* is supported by Toby Devan Lewis, the Andy Warhol Foundation for the Visual Arts, the National Endowment for the Arts, a grant from Acción Cultural Española (AC/E), and the Spanish Cultural Services, Consulate of Spain New York City.\n\nIn collaboration with Paula Vilaplana and José Luis Espejo  \nWith the special participation of Doug Crowghost, Ray Kemble, Vera Scroggins, and Simone TwoShields\n\nResearch:  \nAndrés Jaque, Eno Chen, María Alejandra Linares, Jesse McCormick, Marcos Mouronte, Paula Vilaplana\n\nScientific Advisors:  \nWojciech Gajek, Ryan Schultz\n\nText Editing:  \nWalter Ancarrow, Mariana Fernández\n\nSound:  \nJosé Luis Espejo\n\nMusic:  \nJosé Venditti\n\nField Recordings:  \nGuillaume Capsowl Voisin, José Luis Espejo\n\nSeismic Records:  \nWojciech Gajek\n\nModels:  \nVILAKANG (Chije Kang, Paula Vilaplana)\n\nVideo Editing:  \nRomke Hoogwaerts\n\nStudio Recordings:  \nJohn Bravebull, Joseph Hazan\n\nTechnical Direction:  \nAndré Ferreira\n\nScenic Lead:  \nJD Fontanella\n\nAudio Engineer:  \nVincent Dee\n\nLighting Technician:  \nEdward Charrette\n\nAssistant Audio Technicians:  \nHeidi Lorentz, Mike Nelson\n\nStage Hand:  \nCorey Hucks\n\nProduction Assistant:  \nAndres Barbosa  \n\\_\\_\n\nReseña [**Aquí**](https://metropolismag.com/viewpoints/andres-jaque-being-silica/)",
+  "bloques_final": []
+}

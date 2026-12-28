@@ -1,0 +1,43 @@
+{
+  "titulo": "La Colina Rota (feat. Javi Cruz)",
+  "nombre_menu": "La Colina Rota feat. Javi Cruz (MNCARS)",
+  "nombre_disco": "La Colina Rota (MNCARS)",
+  "en_proyectos": true,
+  "en_discografia": true,
+  "orden": 180,
+  "color": "#fffaf2",
+  "imagen_raton": "/imagenes/raton-la-colina-rota-mncars.webp",
+  "subtitulo": "Performance and cassette at Museo Nacional Centro de Arte Reina Sofia.",
+  "creditos": "Released by Crystal Mine.  \nDate: 2022",
+  "bloques": [
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/la-colina-rota-mncars-01.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/la-colina-rota-mncars-02.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/la-colina-rota-mncars-03.jpg"
+    },
+    {
+      "tipo": "audio",
+      "url": "https://bandcamp.com/EmbeddedPlayer/album=1605689467/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "alto": 120
+    }
+  ],
+  "texto_en": "*If we had known each other long before, surely we would have recorded something.*\n\n*Probably a “Vicalvareña” or “Extremeña” tape to lose later, like the ones we did record each one on our own in the times of rap music.*\n\n*Forgotten and attacked by the rains and the suns, the tape would probably have reached today like this, now without drums or snares or rhymes, washed and burned with new words and synths.*\n\n*Found in a drawer, it is the result of a recording with the public made on September 11, 2021 in the garden of the* ***Reina Sofia Museum****, as part of the \"Electrodomésticas. La domesticidad de lxs múltiples agentes sonorxs\" activity curated by José Luis Espejo, Susana Jiménez Carmona and Sarah Rasines.*\n\n*The recording began by pouring acids on some papers covered with a tempera that began to effervesce, and which now make up the collection of covers of these cassettes.*\n\n*After Javi went up to a terrace, José hid among the plants and they continued recording what can be heard on the broken hill.*\n\n*This bandcamp allows you to listen to a small extract of what happened there, the complete piece can only be heard on magnetic tape.*\n\n*Listen an excerpt* [***here***](https://crystalmine.bandcamp.com/album/la-colina-rota)",
+  "texto_es": "*Si nos hubiéramos conocido mucho antes seguramente habríamos grabado algo, una maqueta vicalvareña o extremeña que perder después, como las que sí grabamos, cada uno por nuestro lado, en los tiempos del rap.*\n\n*Olvidada y atacada por las lluvias y los soles, la cinta habría llegado hasta hoy probablemente así, ya sin bombos ni cajas ni rimas, lavada y abrasada con nuevas verborreas y sintes.*\n\n*Encontrada en algún cajón, es fruto de una grabación con público realizada el 11 de septiembre de 2021 en el jardín del* ***Museo Reina Sofia****, en el marco de la actividad \"Electrodomésticas. La domesticidad de lxs múltiples agentes sonorxs\" comisariada por José Luis Espejo, Susana Jiménez Carmona y Sarah Rasines.*\n\n*La grabación comenzó vertiendo ácidos sobre unos papeles cubiertos con un temple que comenzó a efervescer, y que componen ahora la colección de portadas de estos cassettes.*\n\n*Después Javi subió a una terraza, José se escondió entre las plantas y continuaron grabando lo que se puede escuchar en la colina rota.*\n\n*Este bandcamp permite la escucha de un pequeño extracto de lo allí acontecido, la pieza completa solo se puede escuchar en la cinta magnética.*\n\n*Escucha un extracto* [***aquí***](https://crystalmine.bandcamp.com/album/la-colina-rota)",
+  "bloques_final": [
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/la-colina-rota-mncars-04.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/la-colina-rota-mncars-05.jpg"
+    }
+  ]
+}

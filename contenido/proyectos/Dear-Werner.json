@@ -1,0 +1,33 @@
+{
+  "titulo": "Dear Werner (Original Motion Picture Score)",
+  "nombre_menu": "Dear Werner (OST)",
+  "nombre_disco": "",
+  "en_proyectos": false,
+  "en_discografia": true,
+  "orden": 170,
+  "color": "#fff7e1",
+  "subtitulo": "Original Motion Picture Score for Dear Werner, a film by Pablo Maqueda, narrated in collaboration with Werner Herzog.",
+  "creditos": "Produced by We Love Cinema & Llanero Films.  \nDate: 2020",
+  "bloques": [
+    {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=6vJcT_I3vBw"
+    },
+    {
+      "tipo": "audio",
+      "url": "https://open.spotify.com/embed/album/0thWHalI9lHS5HFoiKLDVL",
+      "alto": 380
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/dear-werner-01.jpg"
+    },
+    {
+      "tipo": "texto",
+      "texto": "## *José Venditti at Dear Werner's live-cinema session at the Cinemascore festival. Photo by Carme Ripollès*"
+    }
+  ],
+  "texto_en": "***Sinopsis:***\n\n*In 1974 Werner Herzog walked from Munich to Paris, an act of faith to prevent the death of his mentor Lotte Eisner.*\n\n*In 2020, a young filmmaker walks following in Herzog’s footsteps in an act of love to one of the best filmmakers of our time. A journey through villages, nature, loneliness and cold, looking for the meaning of filmmaking.*\n\n*Including fragments of the book \"Of Walking in Ice\" by legendary filmmaker Werner Herzog narrated by himself exclusively for the film, DEAR WERNER (Walking on cinema) is a We love cinema production, with the collaboration of La Cinémathèque Française and Werner Herzog.*\n\n***Reviews about the sound design and composition:***\n\n***“Splendid Soundtrack”***  \n*Sergi Sanchez - La Razón*\n\n***\"A first-class sound and visual experience\"***  \n*Boquerini - Imágenes de actualidad*\n\n***“Impressive soundscape created by the composer José Venditti”***  \n*Carlos Loureda - Cine Invisible*\n\n***“A brilliant Score”***  \n*Boquerini - Imágenes de actualidad*\n\n***“Very emotional music by José Venditti”***  \nAstrid Meseguer - La Vanguardia\n\n***“A mental and sensory landscape by José Venditti”***  \nBeatriz Martinez - El periódico\n\nAll media clipping [***Here***](/archivos/clipping-dear-werner.pdf)",
+  "texto_es": "***Sinopsis:***\n\n*En 1974 Werner Herzog caminó desde Múnich a París en un acto de fe para evitar la muerte de su mentora Lotte Eisner.*\n\n*En 2020, un joven director realiza el mismo camino siguiendo los pasos de Herzog, en un acto de amor hacia uno de los mejores cineastas de nuestro tiempo.*\n\n*Un viaje a través de pueblos, naturaleza, soledad y frío en busca del significado de la creación. Incluye fragmentos del libro ‘Del caminar sobre hielo' del legendario cineasta Werner Herzog, narrados por él mismo exclusivamente para la película.*\n\n***Críticas del diseño sonoro y la composición musical:***\n\n***“Una banda sonora espléndida”***  \n*Sergi Sanchez - La Razón*\n\n***\"Una experiencia visual y sonora de primer orden\"***  \n*Boquerini - Imágenes de actualidad*\n\n***“Impresionante paisaje sonoro creado por José Venditti”***  \n*Carlos Loureda - Cine Invisible*\n\n***“Una banda sonora brillante”***  \n*Boquerini - Imágenes de actualidad*\n\n***“Música muy emocional de José Venditti”***  \nAstrid Meseguer - La Vanguardia\n\n***“Un paisaje mental y sensorial de José Venditti”***  \nBeatriz Martinez - El periódico\n\nTodo el clipping de prensa [***AQUÍ***](/archivos/clipping-dear-werner.pdf)",
+  "bloques_final": []
+}

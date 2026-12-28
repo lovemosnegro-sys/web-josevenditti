@@ -1,0 +1,21 @@
+{
+  "titulo": "Salvación at Centro Botín",
+  "nombre_menu": "Salvación at Centro Botín",
+  "nombre_disco": "",
+  "en_proyectos": true,
+  "en_discografia": false,
+  "orden": 190,
+  "color": "#92e8e5",
+  "imagen_raton": "/imagenes/raton-salvacion-at-centro-botin.webp",
+  "subtitulo": "Composition, performance and sound design for the event for the presentation of the international report on research in Arts of the Centro Botin.",
+  "creditos": "Featuring: Marta Verde, Itxaso Navarro, Evan Marks & Mari Paula.  \nDate: 2022",
+  "bloques": [
+    {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=79ReIH3hS3k"
+    }
+  ],
+  "texto_en": "*Commision work for the musical composition, sound design and performance of the event experience for the presentation of the international report on research in Arts for Centro Botín.*\n\nA journey of 5 sound-musical pieces that transit between the soundscape, deconstructed chamber music and electronic concrete music.\n\nCredits:\n\nComposition & Music Design by José Venditti.\n\nVisuals by Marta Verde.\n\nElectronics, piano & voices by Evan Marks.\n\nCello & Percs by Itxaso Navarro.\n\nProduction & filmed by Paola Fernández.\n\nChoreography direction by MariPaula.",
+  "texto_es": "*Encargo de composicion musical, diseño sonoro y performance para el evento de presentación del reporte internacional de la investigación en Artes para el Centro Botin.*\n\nUn viaje a través de 5 piezas sonoro-musicales que transitan entre el paisaje sonoro, la música de cámara deconstruida y la música electrónica concreta.\n\nCréditos:\n\nComposición musical y diseño sonoro por José Venditti.\n\nVisuales por Marta Verde,\n\nElectrónicas, piano y voces por Evan Marks.\n\nCello y percusiones por Itxaso Navarro.\n\nProducción y grabación por Paola Fernández.\n\nDirección coreográfica por MariPaula.",
+  "bloques_final": []
+}

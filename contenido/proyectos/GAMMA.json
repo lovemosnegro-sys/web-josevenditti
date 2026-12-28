@@ -1,0 +1,49 @@
+{
+  "titulo": "GAMMA",
+  "nombre_menu": "Gamma",
+  "nombre_disco": "",
+  "en_proyectos": true,
+  "en_discografia": false,
+  "orden": 280,
+  "color": "#9abbff",
+  "imagen_raton": "/imagenes/raton-gamma.jpg",
+  "subtitulo": "*AV Live-performance by José Venditti & Marta Verde.*",
+  "creditos": "Collaborative project: José Venditti, Marta Verde.  \nDate: 2026",
+  "bloques": [
+    {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=zsGGEQ0P8WE"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/gamma-01.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/gamma-02.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/gamma-03.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/gamma-04.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/gamma-05.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/gamma-06.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/gamma-07.jpg"
+    }
+  ],
+  "texto_en": "**GAMMA**  \n**A live AV by José Venditti & Marta Verde**\n\n---\n\nWe start from a question.  \nWe are not the first to ask it, and we will not be the last.\n\nWhat happens when we die?\n\nThat passage, that change of state, is no longer just an intuition. It has entered the laboratory. In recent years science, in trying to explain it, has not solved the mystery but has made it deeper and more complex.\n\nToday we know that when the heart stops and oxygen runs out, the brain does not shut down in silence. On the contrary, there is a final burst of activity: a peak of Gamma waves (30–100 Hz) that suggests a hyper-real consciousness right at the threshold of death.\n\nGAMMA A/V translates that final pulse into a 50-minute performance.\n\nIt is a physical experience in which sound, light and image become the map of that passage.\n\n---\n\n**Programme**\n\n1. The End\n1. Out-of-Body Experience\n1. The Tunnel and the Passage\n1. Encounter with the Light\n1. Life Review\n1. Return\n\n---\n\n**Credits**\n\nConcept: José Venditti & Marta Verde  \nMusic: José Venditti  \nVisuals: Marta Verde  \nResearch support: Álex Gómez-Marín, theoretical physicist and neuroscientist at CSIC (Spanish National Research Council)  \nLighting design: Nuria Henriquez  \nSound engineer: Gaspar Jalle  \nProduction: Coro  \nBooking & Management: Espacio Vacío",
+  "texto_es": "**GAMMA**  \n**Un live AV de José Venditti & Marta Verde**\n\n---\n\nPartimos de una pregunta.  \nNo somos los primeros en hacerla, no seremos los últimos.\n\n¿Qué ocurre cuando morimos?\n\nEse tránsito, ese cambio de estado, ha dejado de ser solo una intuición para entrar en el laboratorio. En los últimos años la ciencia, al intentar explicarlo, no ha resuelto el misterio, sino que lo ha hecho más profundo y complejo.\n\nHoy sabemos que cuando el corazón se detiene y el oxígeno falta, el cerebro no se apaga en silencio. Al contrario, se produce un último estallido de actividad: un pico de ondas Gamma (30-100 Hz) que sugiere una consciencia hiperreal justo en el umbral de la muerte.\n\nGAMMA A/V es la traducción de ese último pulso a una performance de 50 minutos.\n\nUna experiencia física donde el sonido, la luz y la imagen se convierten en el mapa de ese tránsito.\n\n---\n\n**Repertorio**\n\n1. Final\n1. Experiencia Extracorpórea\n1. El Túnel y el Tránsito\n1. Encuentro con la Luz\n1. Revisión de la Vida\n1. Regreso\n\n---\n\n**Créditos**\n\nConceptualización: José Venditti & Marta Verde  \nMúsica: José Venditti  \nVisuales: Marta Verde  \nApoyo de investigación: Álex Gómez-Marín, físico teórico y neurocientífico del CSIC  \nDiseño de iluminación: Nuria Henriquez  \nTécnico de sonido: Gaspar Jalle  \nProducción: Coro  \nBooking & Management: Espacio Vacío",
+  "bloques_final": []
+}

@@ -1,0 +1,33 @@
+{
+  "titulo": "Rapsodia. Fantasía subterránea",
+  "nombre_menu": "Rapsodia by Ana Morales",
+  "nombre_disco": "",
+  "en_proyectos": true,
+  "en_discografia": false,
+  "orden": 290,
+  "color": "#c4a97d",
+  "imagen_raton": "/imagenes/raton-rapsodia.jpg",
+  "subtitulo": "*Saxophone & live electronics by José Venditti, in a piece by Ana Morales*",
+  "creditos": "Musical direction: Niño de Elche  \nDate: 2026",
+  "bloques": [
+    {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=Ddqy5XccLJI"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/rapsodia-01.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/rapsodia-02.jpg"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/rapsodia-03.jpg"
+    }
+  ],
+  "texto_en": "**Rapsodia. Fantasía subterránea** is a work by dancer and choreographer **Ana Morales**, with musical direction by **Niño de Elche**.\n\nJosé Venditti took part in its creation and performs live on stage, on saxophone and electronics.\n\nIn this piece Ana Morales understands the rhapsody as a free musical form from which to explore the mystery of the creative process. It is a journey of descent, without maps, into an imaginary time and place inspired by the partly historical, partly mythical underground Seville.\n\nIn that descent towards origin, viscera and earth, the aerial gesture takes on meaning, and the telluric and the *jondo* are revealed as something elevated.\n\nIt premiered at the Bienal de Flamenco de Sevilla in 2026.\n\n---\n\n**Credits**\n\nArtistic direction and choreography: Ana Morales  \nMusical direction: Niño de Elche  \nDramaturgy, conceptual support and texts: Enrique Fuenteblanca  \nDance: Ana Morales  \nFlamenco guitar: Manolo Franco  \nSaxophone and electronics: José Venditti  \nVoice: Cristina Sierra  \nVoice-over: Jorge Enrique Pazó Silva  \nProduction direction: María Velasco  \nChoreographic advice: Patricia Guerrero  \nLighting design: Jorge Colomer  \nTechnical direction and lighting: Rafael Gómez  \nSound: Pedro León  \nStage design and costumes: Pol Roig Valdoserra  \nPhotography: Roddritz  \nLive photos: Laura León, Archivo fotográfico Bienal de Flamenco  \nVideo: Agustín Hurtado  \nNational distribution: María Calvo  \nInternational distribution: arteymovimiento\n\n---\n\n## More info [HERE](https://mariacalvo.org/espectaculo/rapsodia/)",
+  "texto_es": "**Rapsodia. Fantasía subterránea** es una obra de la bailaora y coreógrafa **Ana Morales**, con dirección musical de **Niño de Elche**.\n\nJosé Venditti participó en la creación e interpreta la obra en directo, con saxofón y electrónicas.\n\nAna Morales concibe aquí la rapsodia como una forma musical libre desde la que indagar en lo misterioso del proceso creativo. Es un viaje de descenso, sin mapas, a un tiempo y un lugar imaginarios, inspirados en la Sevilla subterránea, en parte histórica y en parte mítica.\n\nEn ese descender hacia el origen, la víscera y la tierra, el gesto aéreo cobra sentido, y lo telúrico y lo jondo se muestran como algo elevado.\n\nSe estrenó en la Bienal de Flamenco de Sevilla en 2026.\n\n---\n\n**Créditos**\n\nDirección artística y coreografía: Ana Morales  \nDirección musical: Niño de Elche  \nDramaturgia, acompañamiento conceptual y textos: Enrique Fuenteblanca  \nBaile: Ana Morales  \nGuitarra flamenca: Manolo Franco  \nSaxofón y electrónicas: José Venditti  \nVoz: Cristina Sierra  \nVoz en off: Jorge Enrique Pazó Silva  \nDirección de producción: María Velasco  \nAsesoría coreográfica: Patricia Guerrero  \nDiseño de iluminación: Jorge Colomer  \nDirección técnica e iluminación: Rafael Gómez  \nSonido: Pedro León  \nEspacio escénico y vestuario: Pol Roig Valdoserra  \nFotografías: Roddritz  \nFotos en directo: Laura León, Archivo fotográfico Bienal de Flamenco  \nVídeo: Agustín Hurtado  \nDistribución nacional: María Calvo  \nDistribución internacional: arteymovimiento\n\n---\n\n## Más información [AQUÍ](https://mariacalvo.org/espectaculo/rapsodia/)",
+  "bloques_final": []
+}

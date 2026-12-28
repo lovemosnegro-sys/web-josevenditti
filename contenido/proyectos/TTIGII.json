@@ -1,0 +1,26 @@
+{
+  "titulo": "TTIGII",
+  "nombre_menu": "TTIGII",
+  "nombre_disco": "",
+  "en_proyectos": false,
+  "en_discografia": true,
+  "orden": 110,
+  "color": "#f6f6f6",
+  "subtitulo": "Digital",
+  "creditos": "Self-edited  \nYear: 2016",
+  "bloques": [
+    {
+      "tipo": "audio",
+      "url": "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/146793530&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true",
+      "alto": 450
+    },
+    {
+      "tipo": "video",
+      "url": "https://vimeo.com/139209483"
+    }
+  ],
+  "texto_en": "*\"The Thrill Isn't Gone II\" is NegroNegro's second EP and it means a continuation through the jazz and electronic experimentation started in his previous work (TTIG, november 2014).*\n\n*In this occasion, the album sound turns more violent by playing with tensions, blows, rhythms and textures, and a clear intention of searching the physical sound experience.*\n\n*In this production a higher presence of modular and saxophone sounds is discerned, which gets the work away from popular music melodies and common structures, without abandoning them completely.*\n\n*\"El caballo del sueño de Rodka\" (\"The horse in Raskolnikov's dream\") is the song that opens the EP: a sound reinterpretation of one of the most shadiest Dostoevsky's passages.*\n\n*\"Nieve ardiendo\" (\"Burning snow\") is the second song, where some clearer melodies appear mixed with an endless loop, wild night voices and various crescendos.*\n\n*The last song, 1080, is the one that plays more with intensities, primitive rhythms and sound pressure.*",
+  "texto_es": "“The Thrill Isn’t Gone II” es el segundo mini-EP de NegrøNegrø, y supone una continuación por el camino de experimentación electrónica y jazz de su anterior trabajo (TTIG, Noviembre 2014).\n\nEn esta ocasión, el sonido del álbum se torna más violento, jugando con tensiones, golpes, ritmos y texturas, y con una clara intención de buscar la experiencia física del sonido.\n\nEn este trabajo se percibe también una mayor presencia de sonidos modulares y de saxofón que alejan la obra de melodías y estructuras comunes de la música popular, pero sin abandonar a éstas del todo.\n\n“El Caballo del Sueño de Rodka” es el primer tema que abre el Ep, una interpretación sonora de uno de los pasajes más turbios de Dostoievsky.\n\n“Nieve Ardiendo” es el segundo tema, donde aparecen algunas melodías más claras, que se mezclan con un loop infinito, voces nocturnas salvajes, y diferentes crescendos.\n\nLa última pieza, “1080”, es de las tres, la que más juega con intensidades, ritmos primitivos, y presión sonora.",
+  "bloques_final": [],
+  "nota_menu": "(as Negrønegrø)"
+}

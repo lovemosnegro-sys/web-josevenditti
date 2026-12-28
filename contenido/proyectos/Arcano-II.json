@@ -1,0 +1,36 @@
+{
+  "titulo": "Arcano II",
+  "nombre_menu": "Arcano II",
+  "nombre_disco": "",
+  "en_proyectos": true,
+  "en_discografia": false,
+  "orden": 60,
+  "color": "#bbd4fd",
+  "imagen_raton": "/imagenes/raton-arcano-ii.webp",
+  "subtitulo": "*AV Live-performance by José Venditti & Marta Verde.*",
+  "creditos": "Collaborative project: José Venditti, Marta Verde.  \nDate: 2019-2020",
+  "bloques": [
+    {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=cAAiaEsiK7E"
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/arcano-ii-01.jpg"
+    },
+    {
+      "tipo": "galeria",
+      "imagenes": [
+        "/imagenes/arcano-ii-02.jpg",
+        "/imagenes/arcano-ii-03.jpg"
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "imagen": "/imagenes/arcano-ii-04.jpg"
+    }
+  ],
+  "texto_en": "Tarot´s Arcane II card represents the Supreme Priestess; The Papesse.\n\nThe Priestess is associated with cosmos, as the couple of two twin universes, supported by one side in a white column (the tangible universe) and by the other in a black one (the intangible universe) .\n\nArcano II is also the second live AV project developed by José Venditti, sound artist and composer; and Marta Verde, digital artist and creative coder.\n\nJosé and Marta work with the limits of melody and noise, harmony and tension, looping and randomness; exercising the balance between composition and free improvisation.\n\nIn their live set, they bring a set formed by audio & video analog synthesizers, light, saxophone, percussion devices and digital processes.\n\nArcano II was premiered in 2019 as second AV project after “El Caballo del Sueño” (2016-2017), performed in festivals and venues like Sonic Dreams Festival (Ireland), La Pascasia (Medellín, Colombia), Heritage Space (Hanoi), The Cave (Taiwan), WOS Festival (Santiago de Compostela), SEMINCI (Valladolid), Medialab Prado (Madrid), Dual Club(Burgos), Telenoika (Barcelona), Intramurs (Valencia)…\n\n---\n\n## For contact and more information about the project you can write or call us [HERE](mailto:lovemosnegro@gmail.com).",
+  "texto_es": "El Arcano II del tarot representa la Suma Sacerdotisa.\n\nLa Sacerdotisa se asocia con el cosmos, como pareja de dos universos gemelos, apoyada en un lado en una columna blanca (el universo material) y al otro una de color negro (el universo antimaterial).\n\nArcano II es también el segundo proyecto de a/v live desarrollado por José Venditti, compositor y artista sonoro y [Marta Verde,](https://martaverde.net/) artista digital y programadora creativa.\n\nMarta y Jose trabajan con los límites de la melodía y el ruido, armonía y tensión, repetición y aleatoriedad, en un ejercicio de equilibrio entre composición y libre improvisación.\n\nEn el directo llevan un set conformado por sintetizadores modulares de sonido y video, luz, saxofón, objetos percutivos y procesamiento digital.\n\nArcano II se estrena en 2019 como segundo proyecto sonoro y visual tras “El Caballo del Sueño(2016-2017)”, que presentaron en festivales y espacios cómo Sonic Dreams Festival (Irlanda), La Pascasia (Medellín), Heritage Space (Hanoi), The Cave (Taiwan), WOS Festival (Santiago), SEMINCI (Valladolid), Media Lab Prado (Madrid), Dual Club(Burgos), Telenoika (Barcelona), Intramurs (Valencia)…\n\n---\n\n## Para contacto y más info del proyecto escríbenos [AQUÍ.](mailto:lovemosnegro@gmail.com)",
+  "bloques_final": []
+}

@@ -1,0 +1,7 @@
+{
+  "name": "web-josevenditti",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node construir.mjs" },
+  "dependencies": { "marked": "^15.0.0", "sharp": "^0.34.0" }
+}
