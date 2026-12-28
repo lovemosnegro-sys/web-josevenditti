@@ -161,7 +161,7 @@ ${await bloques(p.bloques, p.titulo)}
 ${await bloques(p.bloques_final, p.titulo)}`
 })));
 
-const portada = await etiqueta(A.imagen_portada, A.nombre, { primera: true, sizes: '(max-width: 767px) 100vw, 53vw' });
+const portada = await etiqueta(A.imagen_portada, A.nombre, { primera: true, sizes: '(max-width: 767px) 100vw, max(53vw, 150vh)' });
 const inicio = { descripcion: A.descripcion_google, imagen: A.imagen_portada, cuerpo: `<h1 class="oculto">${esc(A.nombre)}</h1><a href="${esc(A.enlace_portada || '/')}" aria-label="${esc((A.enlace_portada || '').slice(1))}">${portada}</a>` };
 await pagina({ slug: '', clase: 'portada', ...inicio });
 await pagina({ slug: 'Home', titulo: 'Menu', clase: 'portada menu-abierto', ...inicio });

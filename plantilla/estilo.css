@@ -70,6 +70,10 @@ b,strong{font-weight:700}
 /* Portada */
 .portada #contenido{margin-left:47%;padding:0;display:flex;align-items:center}
 .portada #contenido a{display:block;width:100%}
+@media (min-width:768px){
+  .portada #contenido a{height:100vh}
+  .portada #contenido img{width:100%;height:100%;object-fit:cover}
+}
 
 /* Fechas */
 .fechas #contenido{padding:3rem;font-size:1.6rem;color:#000}
