@@ -191,4 +191,6 @@ if (repo) {
   const y = await readFile('plantilla/admin/config.yml', 'utf8');
   await writeFile(D + '/admin/config.yml', y.replace('__REPO__', repo).replace('__RAMA__', process.env.BRANCH || 'main'));
 }
+// Permite comprobar qué versión está publicada
+await writeFile(D + '/version.txt', (process.env.COMMIT_REF || 'local') + '\n');
 console.log(`Listo: ${P.length} proyectos, ${lista.length} fechas, ${cache.size} imágenes${repo ? ', panel en /admin' : ''}.`);
